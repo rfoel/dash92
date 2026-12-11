@@ -40,6 +40,12 @@
             "state" : "translated",
             "value" : "Conecta ao seu adaptador Bluetooth OBD1 da Honda para ler os dados do ECU."
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se conecta a tu adaptador Bluetooth OBD1 de Honda para leer los datos de la ECU."
+          }
         }
       }
     },
@@ -58,6 +64,12 @@
             "state" : "translated",
             "value" : "Grava seu trajeto mesmo com o celular bloqueado, quando o carro conecta em segundo plano."
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Graba tu ruta incluso con el teléfono bloqueado, cuando el coche se conecta en segundo plano."
+          }
         }
       }
     },
@@ -75,6 +87,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Grava seu trajeto nas viagens para desenhar o mapa de onde você andou."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Graba tu ruta durante los viajes para dibujar el mapa de por dónde condujiste."
           }
         }
       }

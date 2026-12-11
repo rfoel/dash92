@@ -169,6 +169,7 @@
 			knownRegions = (
 				en,
 				Base,
+				es,
 				"pt-BR",
 			);
 			mainGroup = 533F9F5B2FE9B09C00184598;

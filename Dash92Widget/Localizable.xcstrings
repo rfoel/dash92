@@ -14,6 +14,12 @@
             "state" : "translated",
             "value" : "≈ %@ km de autonomia"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "≈ %@ km de autonomía"
+          }
         }
       }
     },
@@ -23,6 +29,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bateria"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batería"
           }
         }
       }
@@ -34,12 +46,24 @@
             "state" : "translated",
             "value" : "Código %lld"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Código %lld"
+          }
         }
       }
     },
     "Codes %@" : {
       "localizations" : {
         "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Códigos %@"
+          }
+        },
+        "es" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Códigos %@"
@@ -57,12 +81,24 @@
             "state" : "translated",
             "value" : "%lld código(s)"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld código(s)"
+          }
         }
       }
     },
     "Engine" : {
       "localizations" : {
         "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Motor"
+          }
+        },
+        "es" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Motor"
@@ -77,6 +113,12 @@
             "state" : "translated",
             "value" : "Combustível"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Combustible"
+          }
         }
       }
     },
@@ -86,6 +128,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Combustível, autonomia, hodômetro e check engine."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Combustible, autonomía, odómetro y check engine."
           }
         }
       }
@@ -97,6 +145,12 @@
             "state" : "translated",
             "value" : "Luz acesa"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luz encendida"
+          }
         }
       }
     },
@@ -106,6 +160,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Última viagem"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Último viaje"
           }
         }
       }
@@ -117,6 +177,12 @@
             "state" : "translated",
             "value" : "Sem códigos"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin códigos"
+          }
         }
       }
     },
@@ -126,6 +192,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hodômetro"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odómetro"
           }
         }
       }
@@ -137,6 +209,12 @@
             "state" : "translated",
             "value" : "Abra o Dash92"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre Dash92"
+          }
         }
       }
     },
@@ -146,6 +224,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Abra o app para carregar os dados do carro."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre la app para cargar los datos del coche."
           }
         }
       }
@@ -157,6 +241,12 @@
             "state" : "translated",
             "value" : "Autonomia: sem dados"
           }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autonomía: sin datos"
+          }
         }
       }
     },
@@ -166,6 +256,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ligado"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En marcha"
           }
         }
       }

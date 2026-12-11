@@ -9,6 +9,12 @@
             "state": "translated",
             "value": " · %lld dias"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · %lld días"
+          }
         }
       }
     },
@@ -19,6 +25,12 @@
             "state": "translated",
             "value": " · 1 dia"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · 1 día"
+          }
         }
       }
     },
@@ -28,6 +40,12 @@
           "stringUnit": {
             "state": "translated",
             "value": " · gravando"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · grabando"
           }
         }
       }
@@ -40,6 +58,12 @@
             "state": "translated",
             "value": "% parado"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "% al ralentí"
+          }
         }
       }
     },
@@ -49,6 +73,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "% rico"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "% rica"
           }
         }
       }
@@ -66,12 +96,24 @@
             "state": "translated",
             "value": "%1$.1f m · %2$.2f s · %3$.2f G máx"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$.1f m · %2$.2f s · %3$.2f G máx"
+          }
         }
       }
     },
     "%.2f G max": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.2f G máx"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "%.2f G máx"
@@ -123,6 +165,12 @@
             "state": "translated",
             "value": "%1$@: %2$@ → %3$@ cc/min (real %4$@ L × %5$@%% vs estimado %6$@ L)"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@ → %3$@ cc/min (real %4$@ L × %5$@%% vs estimado %6$@ L)"
+          }
         }
       }
     },
@@ -144,6 +192,12 @@
             "state": "translated",
             "value": "%lld atenção"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld atención"
+          }
         }
       }
     },
@@ -153,6 +207,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld verificar"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld revisar"
           }
         }
       }
@@ -164,6 +224,12 @@
             "state": "translated",
             "value": "%lld abastecimentos"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld repostajes"
+          }
         }
       }
     },
@@ -171,6 +237,12 @@
     "%lld normal": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld normal"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld normal"
@@ -192,6 +264,12 @@
             "state": "translated",
             "value": "%1$lld amostras a %2$@ Hz"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld muestras a %2$@ Hz"
+          }
         }
       }
     },
@@ -202,6 +280,12 @@
             "state": "translated",
             "value": "%lld viagens"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld viajes"
+          }
         }
       }
     },
@@ -211,6 +295,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "°C — aquecendo"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "°C — calentando"
           }
         }
       }
@@ -225,6 +315,12 @@
             "state": "translated",
             "value": "1 viagem"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 viaje"
+          }
         }
       }
     },
@@ -234,6 +330,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "100 – 0 km/h (frenagem)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "100 – 0 km/h (frenada)"
           }
         }
       }
@@ -247,6 +349,12 @@
             "state": "translated",
             "value": "Avanço"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avance"
+          }
         }
       }
     },
@@ -256,6 +364,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Todos os canais, para planilhas"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos los canales, para hojas de cálculo"
           }
         }
       }
@@ -267,6 +381,12 @@
             "state": "translated",
             "value": "Quase tudo em ordem"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Casi todo bien"
+          }
         }
       }
     },
@@ -277,12 +397,24 @@
             "state": "translated",
             "value": "Carga do alternador"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carga del alternador"
+          }
         }
       }
     },
     "Arm 0–100": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Armar 0–100"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Armar 0–100"
@@ -297,6 +429,12 @@
             "state": "translated",
             "value": "Armar 100–0"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Armar 100–0"
+          }
         }
       }
     },
@@ -306,6 +444,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Atenção"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atención"
           }
         }
       }
@@ -317,6 +461,12 @@
             "state": "translated",
             "value": "Média"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Promedio"
+          }
         }
       }
     },
@@ -326,6 +476,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "média %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "promedio %@"
           }
         }
       }
@@ -337,6 +493,12 @@
             "state": "translated",
             "value": "média %@ km/L"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "promedio %@ km/L"
+          }
         }
       }
     },
@@ -346,6 +508,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "km/h média"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "km/h prom."
           }
         }
       }
@@ -357,6 +525,12 @@
             "state": "translated",
             "value": "Bateria"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batería"
+          }
         }
       }
     },
@@ -366,6 +540,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bateria antes da partida"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batería antes del arranque"
           }
         }
       }
@@ -377,6 +557,12 @@
             "state": "translated",
             "value": "Bateria fora da faixa — %@ V"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batería fuera de rango — %@ V"
+          }
         }
       }
     },
@@ -386,6 +572,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tensão da bateria vista pelo ECU. Motor ligado (alternador carregando): 13,5–14,5 V. Abaixo de 11,5 V = carga insuficiente; acima de 15,5 V = sobrecarga do alternador."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tensión de la batería vista por la ECU. Motor en marcha (alternador cargando): 13,5–14,5 V. Por debajo de 11,5 V = carga insuficiente; por encima de 15,5 V = el alternador sobrecarga."
           }
         }
       }
@@ -397,6 +589,12 @@
             "state": "translated",
             "value": "Bateria com motor ligado"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batería con el motor en marcha"
+          }
         }
       }
     },
@@ -406,6 +604,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ao volante"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "al volante"
           }
         }
       }
@@ -417,6 +621,12 @@
             "state": "translated",
             "value": "Melhor"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mejor"
+          }
         }
       }
     },
@@ -427,12 +637,24 @@
             "state": "translated",
             "value": "Calibrar vazão automaticamente"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calibrar el caudal automáticamente"
+          }
         }
       }
     },
     "Cancel": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Cancelar"
@@ -447,6 +669,12 @@
             "state": "translated",
             "value": "Carro"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coche"
+          }
         }
       }
     },
@@ -458,12 +686,24 @@
             "state": "translated",
             "value": "Verificar"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revisar"
+          }
         }
       }
     },
     "Check Engine": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check Engine"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Check Engine"
@@ -478,6 +718,12 @@
             "state": "translated",
             "value": "Check engine — %lld código(s) gravado(s)"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check engine — %lld código(s) guardado(s)"
+          }
         }
       }
     },
@@ -487,6 +733,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Consulte o manual de serviço"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consulta el manual de taller"
           }
         }
       }
@@ -498,6 +750,12 @@
             "state": "translated",
             "value": "Limpar"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar"
+          }
         }
       }
     },
@@ -507,6 +765,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Apagar todos os códigos gravados no ECU?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Borrar todos los códigos guardados en la ECU?"
           }
         }
       }
@@ -518,6 +782,12 @@
             "state": "translated",
             "value": "Apagar códigos"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borrar códigos"
+          }
         }
       }
     },
@@ -527,6 +797,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Fechar cursor"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar cursor"
           }
         }
       }
@@ -538,6 +814,12 @@
             "state": "translated",
             "value": "Malha fechada"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lazo cerrado"
+          }
         }
       }
     },
@@ -547,6 +829,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tanques fechados aparecem aqui."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los tanques cerrados aparecen aquí."
           }
         }
       }
@@ -558,6 +846,12 @@
             "state": "translated",
             "value": "Código %lld · OBD1 Honda"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código %lld · Honda OBD1"
+          }
         }
       }
     },
@@ -568,12 +862,24 @@
             "state": "translated",
             "value": "Coletando dados"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recopilando datos"
+          }
         }
       }
     },
     "Connect": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectar"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Conectar"
@@ -588,12 +894,24 @@
             "state": "translated",
             "value": "Conectado"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectado"
+          }
         }
       }
     },
     "Connecting…": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectando…"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Conectando…"
@@ -608,6 +926,12 @@
             "state": "translated",
             "value": "Corrigir"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corregir"
+          }
         }
       }
     },
@@ -617,6 +941,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "km atual do painel"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "km actuales del tablero"
           }
         }
       }
@@ -628,6 +958,12 @@
             "state": "translated",
             "value": "Hodômetro atual (km)"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odómetro actual (km)"
+          }
         }
       }
     },
@@ -637,6 +973,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "sessão atual"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sesión actual"
           }
         }
       }
@@ -648,12 +990,24 @@
             "state": "translated",
             "value": "Tanque atual"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tanque actual"
+          }
         }
       }
     },
     "Cylinders": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cilindros"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Cilindros"
@@ -668,6 +1022,12 @@
             "state": "translated",
             "value": "D16Y8 (testado)"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "D16Y8 (probado)"
+          }
         }
       }
     },
@@ -677,6 +1037,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Data"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fecha"
           }
         }
       }
@@ -689,6 +1055,12 @@
             "state": "translated",
             "value": "Excluir"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar"
+          }
         }
       }
     },
@@ -698,6 +1070,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Excluir este abastecimento"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar este repostaje"
           }
         }
       }
@@ -709,6 +1087,12 @@
             "state": "translated",
             "value": "Excluir este abastecimento? O tanque anterior volta a contar de onde parou."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Eliminar este repostaje? El tanque anterior vuelve a contar desde donde se detuvo."
+          }
         }
       }
     },
@@ -716,6 +1100,12 @@
     "Demo Mode": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo demo"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Modo demo"
@@ -730,12 +1120,24 @@
             "state": "translated",
             "value": "ID detectado"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID detectado"
+          }
         }
       }
     },
     "Device": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dispositivo"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Dispositivo"
@@ -750,6 +1152,12 @@
             "state": "translated",
             "value": "Dispositivos"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dispositivos"
+          }
         }
       }
     },
@@ -760,12 +1168,24 @@
             "state": "translated",
             "value": "Losango = trecho com abastecimento parcial, medido entre dois tanques cheios."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rombo = tramo con un repostaje parcial, medido entre dos tanques llenos."
+          }
         }
       }
     },
     "Disconnected": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desconectado"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Desconectado"
@@ -780,6 +1200,12 @@
             "state": "translated",
             "value": "Distância ÷ combustível estimado pelos bicos injetores em cada viagem. Viagens curtas e com trânsito puxam para baixo."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Distancia ÷ combustible estimado por los inyectores en cada viaje. Los viajes cortos y el tráfico lo bajan."
+          }
         }
       }
     },
@@ -789,6 +1215,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Rodou sem o app? Corrija a km aqui — o combustível gasto no percurso é descontado do tanque usando sua média de consumo."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Condujiste sin la app? Corrige los km aquí: el combustible gastado en ese trayecto se descuenta del tanque con tu consumo promedio."
           }
         }
       }
@@ -800,12 +1232,24 @@
             "state": "translated",
             "value": "duração"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "duración"
+          }
         }
       }
     },
     "E": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "V"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "V"
@@ -820,12 +1264,24 @@
             "state": "translated",
             "value": "Cada sessão do app grava um arquivo aqui."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada sesión de la app guarda un archivo aquí."
+          }
         }
       }
     },
     "Economy per tank": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consumo por tanque"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Consumo por tanque"
@@ -842,6 +1298,12 @@
             "state": "translated",
             "value": "ECU sem resposta"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La ECU no responde"
+          }
         }
       }
     },
@@ -852,12 +1314,24 @@
             "state": "translated",
             "value": "Elétrica"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eléctrico"
+          }
         }
       }
     },
     "Engine": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motor"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Motor"
@@ -872,6 +1346,12 @@
             "state": "translated",
             "value": "Motor (ECT)"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motor (ECT)"
+          }
         }
       }
     },
@@ -881,6 +1361,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Temperatura do líquido de arrefecimento do motor. Normal depois de aquecido: 80–95 °C. Acima de 105 °C indica superaquecimento."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temperatura del refrigerante del motor. Normal en caliente: 80–95 °C. Por encima de 105 °C indica sobrecalentamiento."
           }
         }
       }
@@ -892,6 +1378,12 @@
             "state": "translated",
             "value": "Saúde do motor"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salud del motor"
+          }
         }
       }
     },
@@ -901,6 +1393,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Motor nesta viagem"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motor en este viaje"
           }
         }
       }
@@ -912,12 +1410,24 @@
             "state": "translated",
             "value": "Informe quanto abasteceu e a km do painel para o consumo ficar exato."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indica cuánto cargaste y los km del tablero para que el consumo sea exacto."
+          }
         }
       }
     },
     "Error": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Error"
@@ -932,12 +1442,24 @@
             "state": "translated",
             "value": "km/L est."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "km/L est."
+          }
         }
       }
     },
     "est. litres": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "litros est."
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "litros est."
@@ -952,12 +1474,24 @@
             "state": "translated",
             "value": "Consumo estimado"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consumo estimado"
+          }
         }
       }
     },
     "Expected: 13.7–14.5 V": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esperado: 13,7–14,5 V"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Esperado: 13,7–14,5 V"
@@ -972,6 +1506,12 @@
             "state": "translated",
             "value": "Exportar"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportar"
+          }
         }
       }
     },
@@ -981,6 +1521,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "C"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L"
           }
         }
       }
@@ -992,6 +1538,12 @@
             "state": "translated",
             "value": "Completei o tanque"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Llené el tanque"
+          }
         }
       }
     },
@@ -1001,6 +1553,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Abasteci"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reposté"
           }
         }
       }
@@ -1012,6 +1570,12 @@
             "state": "translated",
             "value": "Esquecer"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Olvidar"
+          }
         }
       }
     },
@@ -1021,6 +1585,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Da partida a frio até 80 °C. Só aparece em partidas a frio. Ficando cada vez mais longo, a válvula termostática pode estar travando aberta."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desde un arranque en frío hasta 80 °C. Solo aparece en arranques en frío. Si cada vez tarda más, el termostato puede estar quedándose abierto."
           }
         }
       }
@@ -1032,6 +1602,12 @@
             "state": "translated",
             "value": "Dados congelados (ECU)"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datos congelados (ECU)"
+          }
         }
       }
     },
@@ -1042,12 +1618,24 @@
             "state": "translated",
             "value": "Combustível"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Combustible"
+          }
         }
       }
     },
     "Generic OBD1": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OBD1 genérico"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "OBD1 genérico"
@@ -1062,6 +1650,12 @@
             "state": "translated",
             "value": "Trajeto GPS, para mapas e Strava"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ruta GPS, para mapas y Strava"
+          }
         }
       }
     },
@@ -1071,6 +1665,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Faixas cinza: o ECU parou de responder e os dados ficaram congelados — fora dos gráficos."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Franjas grises: la ECU dejó de responder y los datos se congelaron; quedan fuera de los gráficos."
           }
         }
       }
@@ -1082,6 +1682,12 @@
             "state": "translated",
             "value": "Motor saudável"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motor sano"
+          }
         }
       }
     },
@@ -1091,6 +1697,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Saudável: 12,2 V ou mais"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sana: 12,2 V o más"
           }
         }
       }
@@ -1102,6 +1714,12 @@
             "state": "translated",
             "value": "Maior temperatura do motor na viagem. O normal é 85–100 °C, com a ventoinha segurando no trânsito. Acima de 105 °C é superaquecimento."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temperatura máxima del motor en el viaje. Lo normal es 85–100 °C, con el electroventilador conteniéndola en el tráfico. Por encima de 105 °C es sobrecalentamiento."
+          }
         }
       }
     },
@@ -1111,6 +1729,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Maior sinal do sensor de detonação. Picos isolados são normais; uma subida consistente indica detonação (combustível ruim, mistura pobre ou carbonização)."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Señal máxima del sensor de detonación. Los picos aislados son normales; una subida constante indica detonación (combustible malo, mezcla pobre o carbonilla)."
           }
         }
       }
@@ -1122,6 +1746,12 @@
             "state": "translated",
             "value": "Maior tensão com o motor ligado (ponto) e a faixa até a menor (barra, inclui a queda da partida). O alternador deve chegar a 13,7–14,5 V; abaixo disso não carrega a bateria, acima pode estar sobrecarregando (regulador)."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tensión máxima con el motor en marcha (punto) y el rango hasta la mínima (barra, incluye la caída del arranque). El alternador debe llegar a 13,7–14,5 V; por debajo no carga la batería, por encima puede estar sobrecargando (regulador)."
+          }
         }
       }
     },
@@ -1131,6 +1761,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Histórico"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Historial"
           }
         }
       }
@@ -1142,6 +1778,12 @@
             "state": "translated",
             "value": "Ideal: ±5% · preocupante além de ±10%"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ideal: ±5% · preocupante más allá de ±10%"
+          }
         }
       }
     },
@@ -1151,6 +1793,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ideal: perto de 50%"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ideal: cerca del 50%"
           }
         }
       }
@@ -1162,6 +1810,12 @@
             "state": "translated",
             "value": "parado"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ralentí"
+          }
         }
       }
     },
@@ -1171,6 +1825,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "MAP na lenta (quente)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MAP al ralentí (caliente)"
           }
         }
       }
@@ -1182,6 +1842,12 @@
             "state": "translated",
             "value": "Tempo parado"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo al ralentí"
+          }
         }
       }
     },
@@ -1191,6 +1857,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vácuo na marcha lenta"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vacío al ralentí"
           }
         }
       }
@@ -1202,6 +1874,12 @@
             "state": "translated",
             "value": "Ignição"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encendido"
+          }
         }
       }
     },
@@ -1211,6 +1889,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Avanço de ignição — quantos graus antes do ponto morto superior a centelha acontece. O ECU varia conforme rotação e carga. Avanço negativo (atraso) sugere detonação ou problema."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avance de encendido: cuántos grados antes del punto muerto superior salta la chispa. La ECU lo varía según las rpm y la carga. Un avance negativo (retraso) sugiere detonación o un problema."
           }
         }
       }
@@ -1222,6 +1906,12 @@
             "state": "translated",
             "value": "Ignição atrasada — %@°"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encendido retrasado — %@°"
+          }
         }
       }
     },
@@ -1231,6 +1921,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "em VTEC"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "en VTEC"
           }
         }
       }
@@ -1242,6 +1938,12 @@
             "state": "translated",
             "value": "Injetor"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inyector"
+          }
         }
       }
     },
@@ -1251,6 +1953,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vazão do bico"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caudal del inyector"
           }
         }
       }
@@ -1262,6 +1970,12 @@
             "state": "translated",
             "value": "A vazão do bico converte o tempo de injeção em litros. Com a calibração ligada, cada tanque cheio ajusta o valor pelo combustível real."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El caudal del inyector convierte el tiempo de inyección en litros. Con la calibración activada, cada tanque lleno lo ajusta al combustible real."
+          }
         }
       }
     },
@@ -1271,6 +1985,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tempo de abertura dos bicos injetores por ciclo (largura de pulso). Cresce com carga e rotação. Acima de 12 ms os bicos estão perto do limite."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo de apertura de los inyectores por ciclo (ancho de pulso). Crece con la carga y las rpm. Por encima de 12 ms los inyectores están cerca de su límite."
           }
         }
       }
@@ -1282,6 +2002,12 @@
             "state": "translated",
             "value": "Correção instantânea de mistura, média com o motor quente em malha fechada. Deve ficar perto de 0%."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrección instantánea de la mezcla, promediada con el motor caliente en lazo cerrado. Debe quedar cerca de 0%."
+          }
         }
       }
     },
@@ -1291,6 +2017,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Admissão (IAT)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Admisión (IAT)"
           }
         }
       }
@@ -1302,6 +2034,12 @@
             "state": "translated",
             "value": "Temperatura do ar admitido pelo motor. Ar mais frio é mais denso e rende mais potência. Sobe em trânsito parado pelo calor do cofre. Acima de 65 °C é anormal."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temperatura del aire de admisión. El aire más frío es más denso y da más potencia. Sube en el tráfico por el calor del vano motor. Por encima de 65 °C es anormal."
+          }
         }
       }
     },
@@ -1311,6 +2049,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ar de admissão muito quente — %lld °C"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aire de admisión muy caliente — %lld °C"
           }
         }
       }
@@ -1322,6 +2066,12 @@
             "state": "translated",
             "value": "Admissão e carga"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Admisión y carga"
+          }
         }
       }
     },
@@ -1331,6 +2081,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pressão absoluta no coletor de admissão — mede a carga do motor. Marcha lenta: ~250–350 mbar. Acelerador no fundo: perto de 1000 mbar (pressão atmosférica). Fora de 100–1050 mbar indica sensor com problema."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presión absoluta en el colector de admisión: mide la carga del motor. Ralentí: ~250–350 mbar. Acelerador a fondo: cerca de 1000 mbar (presión atmosférica). Fuera de 100–1050 mbar indica un sensor averiado."
           }
         }
       }
@@ -1343,6 +2099,12 @@
             "state": "translated",
             "value": "km rodados"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "km recorridos"
+          }
         }
       }
     },
@@ -1353,6 +2115,12 @@
             "state": "translated",
             "value": "km gravados"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "km registrados"
+          }
         }
       }
     },
@@ -1362,6 +2130,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "km de autonomia"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "km de autonomía"
           }
         }
       }
@@ -1375,6 +2149,12 @@
             "state": "translated",
             "value": "Detonação (pico)"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detonación (pico)"
+          }
         }
       }
     },
@@ -1385,6 +2165,12 @@
             "state": "translated",
             "value": "Tensão do sensor de detonação (knock). Vibração do bloco vira sinal elétrico — valores subindo forte sob carga indicam detonação (mistura pobre, avanço demais ou combustível ruim)."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tensión del sensor de detonación (knock). La vibración del bloque se convierte en señal eléctrica; valores que suben mucho bajo carga indican detonación (mezcla pobre, demasiado avance o combustible malo)."
+          }
         }
       }
     },
@@ -1392,6 +2178,12 @@
     "Last": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Última"
@@ -1406,6 +2198,12 @@
             "state": "translated",
             "value": "Última calibração — %@"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última calibración — %@"
+          }
         }
       }
     },
@@ -1415,6 +2213,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Depois"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Más tarde"
           }
         }
       }
@@ -1432,12 +2236,24 @@
             "state": "translated",
             "value": "Última leitura de cada indicador · %1$lld de %2$lld viagens com dados"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última lectura de cada indicador · %1$lld de %2$lld viajes con datos"
+          }
         }
       }
     },
     "litres": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "litros"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "litros"
@@ -1452,12 +2268,24 @@
             "state": "translated",
             "value": "Litros abastecidos"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Litros cargados"
+          }
         }
       }
     },
     "litres used": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "litros usados"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "litros usados"
@@ -1472,6 +2300,12 @@
             "state": "translated",
             "value": "Carga"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carga"
+          }
         }
       }
     },
@@ -1481,6 +2315,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Carregar mais antigos"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cargar anteriores"
           }
         }
       }
@@ -1492,6 +2332,12 @@
             "state": "translated",
             "value": "Carregando telemetria…"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cargando telemetría…"
+          }
         }
       }
     },
@@ -1501,6 +2347,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Correção de mistura de longo prazo — ajuste aprendido pelo ECU ao longo do tempo. Perto de 0% é saudável; valor alto persistente aponta problema mecânico (mistura rica ou pobre crônica)."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrección de mezcla a largo plazo: el ajuste que la ECU aprendió con el tiempo. Cerca de 0% es sano; un valor alto persistente apunta a un problema mecánico (mezcla rica o pobre crónica)."
           }
         }
       }
@@ -1512,6 +2364,12 @@
             "state": "translated",
             "value": "Correção de longo prazo (LTFT)"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrección a largo plazo (LTFT)"
+          }
         }
       }
     },
@@ -1521,6 +2379,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Buscando adaptadores por perto…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscando adaptadores cercanos…"
           }
         }
       }
@@ -1532,6 +2396,12 @@
             "state": "translated",
             "value": "Combustível baixo — %@ L restantes"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poco combustible — quedan %@ L"
+          }
         }
       }
     },
@@ -1541,6 +2411,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "LTFT (motor quente)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LTFT (motor caliente)"
           }
         }
       }
@@ -1552,12 +2428,24 @@
             "state": "translated",
             "value": "Pressão no coletor em marcha lenta, motor quente. Mais baixo = mais vácuo. O valor absoluto depende da altitude; compare com o histórico do próprio carro — subindo com o tempo sugere entrada falsa de ar, ponto atrasado ou desgaste."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presión en el colector al ralentí, motor caliente. Más baja = más vacío. El valor absoluto depende de la altitud; compáralo con el historial del propio coche: si sube con el tiempo sugiere una toma de aire, encendido retrasado o desgaste."
+          }
         }
       }
     },
     "max": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "máx"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "máx"
@@ -1572,12 +2460,24 @@
             "state": "translated",
             "value": "ECT máx"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ECT máx"
+          }
         }
       }
     },
     "max km/h": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "km/h máx"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "km/h máx"
@@ -1592,12 +2492,24 @@
             "state": "translated",
             "value": "rpm máx"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "rpm máx"
+          }
         }
       }
     },
     "Max temperature": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temperatura máxima"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Temperatura máxima"
@@ -1612,12 +2524,24 @@
             "state": "translated",
             "value": "Medindo…"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Midiendo…"
+          }
         }
       }
     },
     "min": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mín"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "mín"
@@ -1632,6 +2556,12 @@
             "state": "translated",
             "value": "mín %@ (inclui a partida)"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mín %@ (incluye el arranque)"
+          }
         }
       }
     },
@@ -1641,6 +2571,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Falha de combustão"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fallo de encendido"
           }
         }
       }
@@ -1652,6 +2588,12 @@
             "state": "translated",
             "value": "Misfire no(s) cilindro(s) %@"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fallo de encendido en cilindro(s) %@"
+          }
         }
       }
     },
@@ -1661,6 +2603,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Falha de combustão (misfire) por cilindro. \"OK\" = nenhum; números indicam quais cilindros estão falhando — vela, cabo, bico ou compressão."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fallo de encendido por cilindro. \"OK\" = ninguno; los números indican qué cilindros fallan: bujía, cable, inyector o compresión."
           }
         }
       }
@@ -1672,6 +2620,12 @@
             "state": "translated",
             "value": "Mistura"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mezcla"
+          }
         }
       }
     },
@@ -1681,6 +2635,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ajuste de mistura que o ECU aprendeu, com o motor quente. Perto de 0% é o ideal; positivo constante = mistura pobre (entrada falsa de ar, bomba fraca), negativo = rica (bico pingando, sonda)."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrección de mezcla que la ECU aprendió, con el motor caliente. Cerca de 0% es lo ideal; siempre positiva = mezcla pobre (toma de aire, bomba débil), negativa = rica (inyector que gotea, sonda O2)."
           }
         }
       }
@@ -1692,6 +2652,12 @@
             "state": "translated",
             "value": "Mais opções"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Más opciones"
+          }
         }
       }
     },
@@ -1701,6 +2667,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nome"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombre"
           }
         }
       }
@@ -1712,6 +2684,12 @@
             "state": "translated",
             "value": "Nenhum adaptador"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin adaptador"
+          }
         }
       }
     },
@@ -1721,6 +2699,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sem códigos"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin códigos"
           }
         }
       }
@@ -1732,6 +2716,12 @@
             "state": "translated",
             "value": "Nenhum dispositivo ainda."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay dispositivos."
+          }
         }
       }
     },
@@ -1741,6 +2731,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sem trilha GPS"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin ruta GPS"
           }
         }
       }
@@ -1752,6 +2748,12 @@
             "state": "translated",
             "value": "Sem logs"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin logs"
+          }
         }
       }
     },
@@ -1761,6 +2763,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nenhuma medição ainda."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay mediciones."
           }
         }
       }
@@ -1772,6 +2780,12 @@
             "state": "translated",
             "value": "Sem telemetria nesta viagem."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin telemetría en este viaje."
+          }
         }
       }
     },
@@ -1781,6 +2795,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nenhuma viagem"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin viajes"
           }
         }
       }
@@ -1792,12 +2812,24 @@
             "state": "translated",
             "value": "Sem viagens ainda"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no hay viajes"
+          }
         }
       }
     },
     "Normal: 85–100 °C": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normal: 85–100 °C"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Normal: 85–100 °C"
@@ -1812,6 +2844,12 @@
             "state": "translated",
             "value": "Sonda O2"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonda O2"
+          }
         }
       }
     },
@@ -1821,6 +2859,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Adaptador OBD1 Bluetooth LE (módulo DX-BT04-E). Adaptadores só com Bluetooth clássico não aparecem no iPhone."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adaptador OBD1 Bluetooth LE (módulo DX-BT04-E). Los adaptadores solo con Bluetooth clásico no aparecen en el iPhone."
           }
         }
       }
@@ -1832,12 +2876,24 @@
             "state": "translated",
             "value": "Hodômetro"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odómetro"
+          }
         }
       }
     },
     "of %@ L": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "de %@ L"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "de %@ L"
@@ -1852,6 +2908,12 @@
             "state": "translated",
             "value": "OK"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
         }
       }
     },
@@ -1861,6 +2923,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ligado: encheu até a boca. Desligado: abastecimento parcial (por valor) — o consumo é calculado entre dois tanques cheios."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activado: lleno hasta arriba. Desactivado: carga parcial (por importe); el consumo se calcula entre dos tanques llenos."
           }
         }
       }
@@ -1872,6 +2940,12 @@
             "state": "translated",
             "value": "Fora de alcance"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fuera de alcance"
+          }
         }
       }
     },
@@ -1881,6 +2955,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Superaquecimento — ECT %lld °C"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sobrecalentamiento — ECT %lld °C"
           }
         }
       }
@@ -1892,12 +2972,24 @@
             "state": "translated",
             "value": "Tensão da sonda lambda (sensor de oxigênio no escape). Em malha fechada (CL) oscila entre ~0,1 V e ~0,9 V — oscilar é sinal de saúde. CL = ECU corrigindo mistura pela sonda; OL (malha aberta) = tabelas fixas (motor frio ou acelerador no fundo)."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tensión de la sonda lambda (sensor de oxígeno en el escape). En lazo cerrado (CL) oscila entre ~0,1 V y ~0,9 V; oscilar es señal de salud. CL = la ECU corrige la mezcla con la sonda; OL (lazo abierto) = tablas fijas (motor frío o acelerador a fondo)."
+          }
         }
       }
     },
     "partial": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "parcial"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "parcial"
@@ -1912,6 +3004,12 @@
             "state": "translated",
             "value": "Pico de detonação"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pico de detonación"
+          }
         }
       }
     },
@@ -1919,6 +3017,12 @@
     "Profile": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perfil"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Perfil"
@@ -1933,6 +3037,12 @@
             "state": "translated",
             "value": "Log bruto, com a RAM do ECU"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log en bruto, con la RAM de la ECU"
+          }
         }
       }
     },
@@ -1942,6 +3052,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pronto — passe de 100 km/h e freie até parar"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listo: pasa de 100 km/h y frena hasta detenerte"
           }
         }
       }
@@ -1953,12 +3069,24 @@
             "state": "translated",
             "value": "Pronto — pare o carro e acelere"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listo: detén el coche y acelera"
+          }
         }
       }
     },
     "Reconnect": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconectar"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Reconectar"
@@ -1973,6 +3101,12 @@
             "state": "translated",
             "value": "GRAVANDO"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GRABANDO"
+          }
         }
       }
     },
@@ -1982,6 +3116,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Faixa vermelha"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Línea roja"
           }
         }
       }
@@ -1993,6 +3133,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Restaurar padrão do D16Y8"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restablecer valores del D16Y8"
           }
         }
       }
@@ -2006,12 +3152,24 @@
             "state": "translated",
             "value": "Salvar"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar"
+          }
         }
       }
     },
     "Scan": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Buscar"
@@ -2026,6 +3184,12 @@
             "state": "translated",
             "value": "Buscando…"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscando…"
+          }
         }
       }
     },
@@ -2036,12 +3200,24 @@
             "state": "translated",
             "value": "Leituras dos sensores no momento em que o código foi gravado. O OBD1 não guarda a rotação."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lecturas de los sensores en el momento en que se guardó el código. El OBD1 no guarda las rpm."
+          }
         }
       }
     },
     "Settings": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Ajustes"
@@ -2056,6 +3232,12 @@
             "state": "translated",
             "value": "Parcela do tempo em malha fechada em que a sonda indicou mistura rica. Uma sonda saudável oscila e fica perto de 50%; muito longe disso indica sonda lenta ou mistura deslocada."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parte del tiempo en lazo cerrado en que la sonda O2 marcó mezcla rica. Una sonda sana oscila y queda cerca del 50%; muy lejos de eso indica una sonda lenta o una mezcla desviada."
+          }
         }
       }
     },
@@ -2066,12 +3248,24 @@
             "state": "translated",
             "value": "Parcela do tempo com o motor ligado e o carro parado (trânsito, aquecimento). Explica boa parte da variação de consumo."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parte del tiempo con el motor en marcha y el coche detenido (tráfico, calentamiento). Explica buena parte de la variación del consumo."
+          }
         }
       }
     },
     "Shift light": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shift light"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Shift light"
@@ -2086,6 +3280,12 @@
             "state": "translated",
             "value": "Correção de mistura de curto prazo — quanto o ECU está corrigindo o combustível agora, guiado pela sonda O2. Perto de 0% é o ideal; acima de ±10% indica mistura fora do esperado (vazamento de vácuo, bico sujo, sonda fraca)."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrección de mezcla a corto plazo: cuánto está corrigiendo la ECU el combustible ahora, guiada por la sonda O2. Cerca de 0% es lo ideal; más allá de ±10% la mezcla está desajustada (toma de aire, inyector sucio, sonda débil)."
+          }
         }
       }
     },
@@ -2095,6 +3295,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Correção de curto prazo (STFT)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrección a corto plazo (STFT)"
           }
         }
       }
@@ -2106,12 +3312,24 @@
             "state": "translated",
             "value": "Mostra todos os canais. Esconde códigos de falha que não existem na lista OBD1 da Honda (bits que vêm ligados em ECUs saudáveis)."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muestra todos los canales. Oculta los códigos de falla que no existen en la lista OBD1 de Honda (bits activos en ECUs sanas)."
+          }
         }
       }
     },
     "since %@": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "desde %@"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "desde %@"
@@ -2126,6 +3344,12 @@
             "state": "translated",
             "value": "Pular"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Omitir"
+          }
         }
       }
     },
@@ -2135,6 +3359,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Algo para verificar"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Algo para revisar"
           }
         }
       }
@@ -2146,6 +3376,12 @@
             "state": "translated",
             "value": "Velocidade"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velocidad"
+          }
         }
       }
     },
@@ -2155,6 +3391,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Velocidade e rotação"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velocidad y rpm"
           }
         }
       }
@@ -2166,6 +3408,12 @@
             "state": "translated",
             "value": "STFT (motor quente)"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "STFT (motor caliente)"
+          }
         }
       }
     },
@@ -2176,6 +3424,12 @@
             "state": "translated",
             "value": "Parar"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detener"
+          }
         }
       }
     },
@@ -2183,6 +3437,12 @@
     "Tank": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tanque"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Tanque"
@@ -2197,12 +3457,24 @@
             "state": "translated",
             "value": "Nível do tanque %@"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nivel del tanque %@"
+          }
         }
       }
     },
     "Temperatures": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temperaturas"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Temperaturas"
@@ -2217,6 +3489,12 @@
             "state": "translated",
             "value": "O app reconecta sozinho ao adaptador salvo sempre que a ignição liga."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La app se reconecta sola al adaptador guardado cada vez que se da el contacto."
+          }
         }
       }
     },
@@ -2226,6 +3504,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "O ECU não tem códigos de falha gravados."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La ECU no tiene códigos de falla guardados."
           }
         }
       }
@@ -2237,6 +3521,12 @@
             "state": "translated",
             "value": "A faixa vermelha define a escala do conta-giros. O shift light apita uma vez por esticada acima da rotação dele."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La línea roja define la escala del cuentarrevoluciones. El shift light pita una vez por estirada por encima de sus rpm."
+          }
         }
       }
     },
@@ -2246,6 +3536,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "O carro de referência (Civic EG, D16Y8). Mascara os bits de DTC que vêm ligados num ECU saudável e esconde LTFT, BARO e ELD, que esse ECU não preenche."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El coche de referencia (Civic EG, D16Y8). Enmascara los bits de DTC que aparecen activos en una ECU sana y oculta LTFT, BARO y ELD, que esta ECU no rellena."
           }
         }
       }
@@ -2257,12 +3553,24 @@
             "state": "translated",
             "value": "Estes indicadores aparecem conforme o app grava viagens com a telemetria completa (5 Hz). Viagens antigas não têm essas medidas."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estos indicadores aparecen a medida que la app graba viajes con la telemetría completa (5 Hz). Los viajes antiguos no tienen estas medidas."
+          }
         }
       }
     },
     "Throttle (TPS)": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acelerador (TPS)"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Acelerador (TPS)"
@@ -2277,6 +3585,12 @@
             "state": "translated",
             "value": "Posição da borboleta do acelerador. 0% = pé fora do pedal, 100% = acelerador no fundo."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posición de la mariposa del acelerador. 0% = pie fuera del pedal, 100% = acelerador a fondo."
+          }
         }
       }
     },
@@ -2286,6 +3600,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Viagens"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viajes"
           }
         }
       }
@@ -2297,6 +3617,12 @@
             "state": "translated",
             "value": "Viagens são gravadas automaticamente enquanto o app está conectado ao carro."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los viajes se graban automáticamente mientras la app está conectada al coche."
+          }
         }
       }
     },
@@ -2306,6 +3632,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Códigos de falha"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Códigos de falla"
           }
         }
       }
@@ -2317,6 +3649,12 @@
             "state": "translated",
             "value": "Típico: até 12 min"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Típico: hasta 12 min"
+          }
         }
       }
     },
@@ -2326,6 +3664,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Código desconhecido"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código desconocido"
           }
         }
       }
@@ -2337,6 +3681,12 @@
             "state": "translated",
             "value": "Atualizar hodômetro"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualizar odómetro"
+          }
         }
       }
     },
@@ -2346,6 +3696,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Usados para estimar o consumo pela largura de pulso dos bicos. D16Y8 original: tanque de 45 L, bicos de 240 cc/min."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se usan para estimar el consumo por el ancho de pulso de los inyectores. D16Y8 de serie: tanque de 45 L, inyectores de 240 cc/min."
           }
         }
       }
@@ -2357,6 +3713,12 @@
             "state": "translated",
             "value": "Veículo"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vehículo"
+          }
         }
       }
     },
@@ -2366,6 +3728,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tensão com a chave ligada, antes de dar a partida — mostra a saúde da bateria em repouso. Caindo viagem após viagem, a bateria está perdendo capacidade."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tensión con el contacto dado, antes del arranque: muestra la salud de la batería en reposo. Si baja viaje tras viaje, la batería está perdiendo capacidad."
           }
         }
       }
@@ -2378,6 +3746,12 @@
             "state": "translated",
             "value": "Aguardando dados"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esperando datos"
+          }
         }
       }
     },
@@ -2387,6 +3761,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aquecimento desde %@°"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calentamiento desde %@°"
           }
         }
       }
@@ -2398,6 +3778,12 @@
             "state": "translated",
             "value": "Tempo de aquecimento"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiempo de calentamiento"
+          }
         }
       }
     },
@@ -2407,6 +3793,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ min mais rápido que o normal"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ min más rápido de lo habitual"
           }
         }
       }
@@ -2418,6 +3810,12 @@
             "state": "translated",
             "value": "%@ min mais lento que o normal"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ min más lento de lo habitual"
+          }
         }
       }
     },
@@ -2427,6 +3825,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@%% menos econômico"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@%% menos económico"
           }
         }
       }
@@ -2438,6 +3842,12 @@
             "state": "translated",
             "value": "%@%% mais econômico"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@%% más económico"
+          }
         }
       }
     },
@@ -2447,6 +3857,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld outras viagens"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld viajes más"
           }
         }
       }
@@ -2458,6 +3874,12 @@
             "state": "translated",
             "value": "1 outra viagem"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 viaje más"
+          }
         }
       }
     },
@@ -2467,6 +3889,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "No tempo de sempre"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como siempre"
           }
         }
       }
@@ -2478,6 +3906,12 @@
             "state": "translated",
             "value": "Duração de cada viagem neste trajeto"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duración de cada viaje en esta ruta"
+          }
         }
       }
     },
@@ -2487,6 +3921,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vazio"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vacío"
           }
         }
       }
@@ -2498,6 +3938,12 @@
             "state": "translated",
             "value": "Cheio"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lleno"
+          }
         }
       }
     },
@@ -2507,6 +3953,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Alerta do motor"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aviso del motor"
           }
         }
       }
@@ -2518,6 +3970,12 @@
             "state": "translated",
             "value": "Nível de combustível"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nivel de combustible"
+          }
         }
       }
     },
@@ -2527,6 +3985,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Combustível"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Combustible"
           }
         }
       }
@@ -2538,6 +4002,12 @@
             "state": "translated",
             "value": "Nenhum tanque aberto. Informe o nível atual pelo marcador de combustível ou toque em “Abasteci” depois de abastecer."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay tanque abierto. Indica el nivel actual según el indicador de combustible o toca “Reposté” después de cargar."
+          }
         }
       }
     },
@@ -2547,6 +4017,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Leia no marcador de combustível. O próximo tanque cheio troca esta estimativa por números reais."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Léelo en el indicador de combustible. El próximo tanque lleno reemplaza esta estimación por números reales."
           }
         }
       }
@@ -2558,6 +4034,12 @@
             "state": "translated",
             "value": "Mesmo trajeto"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Misma ruta"
+          }
         }
       }
     },
@@ -2567,6 +4049,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Informar nível atual"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indicar nivel actual"
           }
         }
       }
@@ -2578,6 +4066,12 @@
             "state": "translated",
             "value": "O app mantém o valor atualizado pela velocidade enquanto você dirige."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La app lo mantiene actualizado con la velocidad mientras conduces."
+          }
         }
       }
     },
@@ -2587,6 +4081,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Consumo de sempre"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consumo habitual"
           }
         }
       }
@@ -2598,6 +4098,12 @@
             "state": "translated",
             "value": "melhor min"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mejor min"
+          }
         }
       }
     },
@@ -2607,6 +4113,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "min de costume"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "min habitual"
           }
         }
       }
@@ -2618,6 +4130,12 @@
             "state": "translated",
             "value": "km/L de costume"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "km/L habitual"
+          }
         }
       }
     },
@@ -2627,6 +4145,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "tempo"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tiempo"
           }
         }
       }
@@ -2638,6 +4162,12 @@
             "state": "translated",
             "value": "viagens"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "viajes"
+          }
         }
       }
     },
@@ -2647,6 +4177,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Abrir uma issue no GitHub"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir un issue en GitHub"
           }
         }
       }
@@ -2658,6 +4194,12 @@
             "state": "translated",
             "value": "Compartilhar o último log"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compartir el último log"
+          }
         }
       }
     },
@@ -2667,6 +4209,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Reportar minha ECU"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reportar mi ECU"
           }
         }
       }
@@ -2678,6 +4226,12 @@
             "state": "translated",
             "value": "Outro motor ou outra ECU? A issue já vem com o ID da ECU e um dump da RAM. Anexe o log, de preferência de um trajeto com o motor quente."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Otro motor u otra ECU? El issue viene con el ID de la ECU y un volcado de la RAM. Adjunta el log, idealmente de un trayecto con el motor caliente."
+          }
         }
       }
     },
@@ -2687,6 +4241,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Marcha lenta"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ralentí"
           }
         }
       }
@@ -2698,6 +4258,12 @@
             "state": "translated",
             "value": "Alvo da ECU: %@ rpm. Muito longe disso, o controle de marcha lenta (IACV) não está conseguindo segurar: corpo de borboleta sujo, entrada falsa de ar ou IACV travando."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Objetivo de la ECU: %@ rpm. Muy lejos de eso, el control de ralentí (IACV) no logra sostenerlo: cuerpo de mariposa sucio, toma de aire o IACV agarrotada."
+          }
         }
       }
     },
@@ -2707,6 +4273,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Um Honda OBD1 quente fica em torno de 700-900 rpm em marcha lenta, sem carga."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un Honda OBD1 caliente queda alrededor de 700-900 rpm al ralentí, sin carga."
           }
         }
       }
@@ -2718,6 +4290,12 @@
             "state": "translated",
             "value": "Estabilidade da lenta"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estabilidad del ralentí"
+          }
         }
       }
     },
@@ -2727,6 +4305,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Quanto o giro oscila. Lenta instável ou falhando indica entrada falsa de ar, ignição ou IACV."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuánto oscilan las rpm. Un ralentí inestable o irregular apunta a una toma de aire, al encendido o a la IACV."
           }
         }
       }
@@ -2738,6 +4322,12 @@
             "state": "translated",
             "value": "Pressão no coletor, menor = mais vácuo. Um motor saudável fica em torno de 250-400 mbar na lenta (um pouco mais em altitude)."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presión en el colector, menor = más vacío. Un motor sano queda alrededor de 250-400 mbar al ralentí (algo más en altura)."
+          }
         }
       }
     },
@@ -2747,6 +4337,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Média em malha fechada. Positivo = a ECU está adicionando combustível (pobre), negativo = tirando (rica)."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Promedio en lazo cerrado. Positivo = la ECU está agregando combustible (pobre), negativo = quitando (rica)."
           }
         }
       }
@@ -2758,6 +4354,12 @@
             "state": "translated",
             "value": "A correção que a ECU aprendeu. Perto de zero é o ideal."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La corrección que la ECU aprendió. Cerca de cero es lo ideal."
+          }
         }
       }
     },
@@ -2767,6 +4369,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "malha aberta"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "lazo abierto"
           }
         }
       }
@@ -2778,6 +4386,12 @@
             "state": "translated",
             "value": "A ECU ficou em malha aberta quase o tempo todo, então não está usando a sonda. Normal logo após a partida; quente e em lenta deveria estar em malha fechada."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La ECU estuvo en lazo abierto casi todo el tiempo, así que no está usando la sonda O2. Es normal justo después del arranque; caliente y al ralentí debería estar en lazo cerrado."
+          }
         }
       }
     },
@@ -2787,6 +4401,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ trocas / 10 s"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ cambios / 10 s"
           }
         }
       }
@@ -2798,6 +4418,12 @@
             "state": "translated",
             "value": "Quantas vezes a sonda alterna entre rica e pobre. Uma sonda boa troca várias vezes a cada 10 s; lenta ou parada indica sonda preguiçosa ou morta."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuántas veces la sonda alterna entre rica y pobre. Una sonda sana cambia varias veces cada 10 s; una lenta o plana está perezosa o muerta."
+          }
         }
       }
     },
@@ -2807,6 +4433,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Deve ficar em 13,7-14,5 V com o motor ligado. Abaixo: alternador ou correia; acima: regulador de tensão."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Debe estar en 13,7-14,5 V con el motor en marcha. Menos: alternador o correa; más: regulador de tensión."
           }
         }
       }
@@ -2818,6 +4450,12 @@
             "state": "translated",
             "value": "Falhas de ignição"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fallos de encendido"
+          }
         }
       }
     },
@@ -2827,6 +4465,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nenhum cilindro registrou falha durante o teste."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ningún cilindro marcó fallo durante la prueba."
           }
         }
       }
@@ -2838,6 +4482,12 @@
             "state": "translated",
             "value": "Verifique velas, cabos, bico e compressão dos cilindros marcados."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revisa bujías, cables, inyector y compresión de los cilindros marcados."
+          }
         }
       }
     },
@@ -2847,6 +4497,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "A ECU não tem códigos gravados."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La ECU no tiene códigos guardados."
           }
         }
       }
@@ -2858,6 +4514,12 @@
             "state": "translated",
             "value": "Veja em Códigos de falha o que cada um significa."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mira en Códigos de falla qué significa cada uno."
+          }
         }
       }
     },
@@ -2867,6 +4529,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Check-up"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chequeo"
           }
         }
       }
@@ -2878,6 +4546,12 @@
             "state": "translated",
             "value": "Teste em lenta, motor quente"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prueba al ralentí en caliente"
+          }
         }
       }
     },
@@ -2887,6 +4561,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Estacione, deixe o motor chegar na temperatura de trabalho e em marcha lenta sem carga (ar e faróis desligados). Leva uns 30 segundos e pausa sempre que uma condição deixa de valer."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estaciona, deja que el motor llegue a temperatura de trabajo y al ralentí sin carga (aire acondicionado y luces apagados). Tarda unos 30 segundos y se pausa cada vez que se pierde una condición."
           }
         }
       }
@@ -2898,6 +4578,12 @@
             "state": "translated",
             "value": "Conectado à ECU"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectado a la ECU"
+          }
         }
       }
     },
@@ -2907,6 +4593,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Motor quente (80 °C ou mais)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motor caliente (80 °C o más)"
           }
         }
       }
@@ -2918,6 +4610,12 @@
             "state": "translated",
             "value": "Em lenta, pé fora do acelerador"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Al ralentí, pie fuera del pedal"
+          }
         }
       }
     },
@@ -2927,6 +4625,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Parado"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detenido"
           }
         }
       }
@@ -2938,6 +4642,12 @@
             "state": "translated",
             "value": "Gravando…"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grabando…"
+          }
         }
       }
     },
@@ -2947,6 +4657,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pausado: aguardando as condições acima"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En pausa: esperando las condiciones de arriba"
           }
         }
       }
@@ -2958,6 +4674,12 @@
             "state": "translated",
             "value": "Tudo em ordem"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todo bien"
+          }
         }
       }
     },
@@ -2967,6 +4689,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dados de demonstração"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datos de demostración"
           }
         }
       }
@@ -2978,12 +4706,24 @@
             "state": "translated",
             "value": "Rodar de novo"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repetir"
+          }
         }
       }
     },
     "Start": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciar"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Iniciar"
@@ -2998,6 +4738,12 @@
             "state": "translated",
             "value": "Fazer um check-up"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hacer un chequeo"
+          }
         }
       }
     },
@@ -3007,6 +4753,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "30 segundos em lenta com o motor quente: lenta, vácuo, correções, sonda, carga, falhas"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 segundos al ralentí en caliente: ralentí, vacío, correcciones, O2, carga, fallos"
           }
         }
       }
@@ -3018,6 +4770,12 @@
             "state": "translated",
             "value": "Replay"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repetición"
+          }
         }
       }
     },
@@ -3027,6 +4785,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Fechar replay"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar repetición"
           }
         }
       }
@@ -3038,6 +4802,12 @@
             "state": "translated",
             "value": "Reproduzir no painel"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reproducir en el tablero"
+          }
         }
       }
     },
@@ -3047,6 +4817,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Não foi possível ler ou gravar o arquivo."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo leer ni escribir el archivo."
           }
         }
       }
@@ -3058,6 +4834,12 @@
             "state": "translated",
             "value": "Este arquivo não é um backup do Dash92."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este archivo no es una copia de seguridad de Dash92."
+          }
         }
       }
     },
@@ -3067,6 +4849,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Salvar um backup"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar una copia de seguridad"
           }
         }
       }
@@ -3078,6 +4866,12 @@
             "state": "translated",
             "value": "Restaurar de um backup"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurar una copia de seguridad"
+          }
         }
       }
     },
@@ -3087,6 +4881,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Backup"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia de seguridad"
           }
         }
       }
@@ -3098,6 +4898,12 @@
             "state": "translated",
             "value": "Viagens, histórico de combustível e estes ajustes em um arquivo só. Salve no iCloud Drive para guardar ou levar para outro iPhone."
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viajes, historial de combustible y estos ajustes en un solo archivo. Guárdalo en iCloud Drive para tenerlo a salvo o pasarlo a otro iPhone."
+          }
         }
       }
     },
@@ -3108,12 +4914,24 @@
             "state": "translated",
             "value": "Substituir todas as viagens, o histórico de combustível e os ajustes pelo backup?"
           }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Reemplazar todos los viajes, el historial de combustible y los ajustes por la copia de seguridad?"
+          }
         }
       }
     },
     "Restore": {
       "localizations": {
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurar"
+          }
+        },
+        "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Restaurar"
@@ -3127,6 +4945,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Backup restaurado."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia de seguridad restaurada."
           }
         }
       }
