@@ -803,7 +803,16 @@
         }
       }
     },
-    "E": {},
+    "E": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "V"
+          }
+        }
+      }
+    },
     "Each app session writes a file here.": {
       "localizations": {
         "pt-BR": {
@@ -906,16 +915,6 @@
         }
       }
     },
-    "Enter the current odometer reading from the dash. The app keeps it updated as you drive (you can correct it later in Fuel).": {
-      "localizations": {
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Digite a quilometragem atual do painel. O app passa a atualizar conforme você anda (dá pra corrigir depois em Combustível)."
-          }
-        }
-      }
-    },
     "Error": {
       "localizations": {
         "pt-BR": {
@@ -976,7 +975,16 @@
         }
       }
     },
-    "F": {},
+    "F": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C"
+          }
+        }
+      }
+    },
     "Filled to the top": {
       "localizations": {
         "pt-BR": {
@@ -1757,16 +1765,6 @@
         }
       }
     },
-    "No tanks logged. Tap “Filled up” after refuelling.": {
-      "localizations": {
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nenhum tanque registrado. Toque em “Abasteci” depois de abastecer."
-          }
-        }
-      }
-    },
     "No telemetry in this trip.": {
       "localizations": {
         "pt-BR": {
@@ -2399,6 +2397,246 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tempo de aquecimento"
+          }
+        }
+      }
+    },
+    "%@ min faster than usual": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ min mais rápido que o normal"
+          }
+        }
+      }
+    },
+    "%@ min slower than usual": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ min mais lento que o normal"
+          }
+        }
+      }
+    },
+    "%@%% less economical": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@%% menos econômico"
+          }
+        }
+      }
+    },
+    "%@%% more economical": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@%% mais econômico"
+          }
+        }
+      }
+    },
+    "%lld other trips": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld outras viagens"
+          }
+        }
+      }
+    },
+    "1 other trip": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 outra viagem"
+          }
+        }
+      }
+    },
+    "About the usual time": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No tempo de sempre"
+          }
+        }
+      }
+    },
+    "Duration of each trip on this route": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duração de cada viagem neste trajeto"
+          }
+        }
+      }
+    },
+    "Empty": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vazio"
+          }
+        }
+      }
+    },
+    "Full": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cheio"
+          }
+        }
+      }
+    },
+    "Engine warning": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alerta do motor"
+          }
+        }
+      }
+    },
+    "Fuel level": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nível de combustível"
+          }
+        }
+      }
+    },
+    "Fuel tracking": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Combustível"
+          }
+        }
+      }
+    },
+    "No tank open. Set the current level from the fuel gauge, or tap “Filled up” after refuelling.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum tanque aberto. Informe o nível atual pelo marcador de combustível ou toque em “Abasteci” depois de abastecer."
+          }
+        }
+      }
+    },
+    "Read it off the fuel gauge. The next full fill-up replaces this guess with real numbers.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leia no marcador de combustível. O próximo tanque cheio troca esta estimativa por números reais."
+          }
+        }
+      }
+    },
+    "Same route": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mesmo trajeto"
+          }
+        }
+      }
+    },
+    "Set current level": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informar nível atual"
+          }
+        }
+      }
+    },
+    "The app keeps it updated from vehicle speed as you drive.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O app mantém o valor atualizado pela velocidade enquanto você dirige."
+          }
+        }
+      }
+    },
+    "Usual economy": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consumo de sempre"
+          }
+        }
+      }
+    },
+    "best min": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "melhor min"
+          }
+        }
+      }
+    },
+    "usual min": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "min de costume"
+          }
+        }
+      }
+    },
+    "usual km/L": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "km/L de costume"
+          }
+        }
+      }
+    },
+    "time": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tempo"
+          }
+        }
+      }
+    },
+    "trips": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "viagens"
           }
         }
       }

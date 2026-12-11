@@ -50,6 +50,16 @@
     "Dash92" : {
 
     },
+    "%lld code(s)" : {
+      "localizations" : {
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld código(s)"
+          }
+        }
+      }
+    },
     "Engine" : {
       "localizations" : {
         "pt-BR" : {
