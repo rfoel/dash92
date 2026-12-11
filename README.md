@@ -46,13 +46,19 @@ If you try it on another car, please open an issue with your debug log
 - **Trips**: recorded automatically (including in the background) at 5 Hz with
   GPS, route map and charts, and JSONL export
 - **Performance**: 0–100 km/h, 100–0 braking and a G-meter
-- **Audible alerts**: overheating, shift light, low fuel
+- **Audible alerts**: overheating, shift light, low fuel; warnings also arrive
+  as notifications when the phone is locked
+- **Live Activity**: speed, temperature, fuel and trip time on the Lock Screen
+  and in the Dynamic Island while a trip records
 - **Widget**: last known state on the home and lock screens
 - **Vehicle & ECU profiles**: cylinders, redline, shift light, VTEC, tank,
   injectors, and per-ECU quirks (DTC masks, channels the ECU doesn't fill)
 - **Export**: trips as CSV (all channels), GPX (route) or raw JSON Lines
 - **Auto-connect**: reconnects when the ignition comes back on
-- **Demo mode**: synthetic data (automatic in the simulator)
+- **Same route**: each trip compared with your other drives on the same route
+  (time and economy)
+- **Demo mode**: synthetic data (automatic in the simulator, with sample trip
+  and fuel history)
 - **Languages**: English and Brazilian Portuguese (follows the device;
   English otherwise)
 

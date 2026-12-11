@@ -116,6 +116,9 @@ it reconnects when the ignition returns. Classic-BT-only adapters won't work.
 - `FuelTracker`: burn = injectorPW(ms) × RPM/2 × cylinders × flow. Defaults
   match the D16Y8: 45 L tank, 240 cc/min injectors. Publishes at 1 Hz.
   Odometer is virtual: seeded once, integrated from VSS.
+- First real connection opens `FuelSetupView` (odometer + current level in
+  eighths of the tank) when there's no odometer or no open tank; "Later" sets
+  `fuel.setupDeferred`. Also reachable from Fuel when no tank is open.
 - Fill-ups close a `TankSession`; `full` = topped to the brim. km/L is only
   shown per group between full fills (`groupKmPerL`). On a full fill with ≥80%
   of the group's km logged, `injectorFlowCcMin` is nudged halfway toward the
@@ -152,6 +155,28 @@ happen on engine on/off and DTC changes, at most every 5 min while driving, and
 on foreground/background transitions. Demo never writes the snapshot. An
 "engine on" snapshot older than 15 min is treated as off.
 
+## Live Activity & notifications
+
+- `DriveAttributes` (`Shared/DriveActivity.swift`) is the Lock Screen /
+  Dynamic Island activity, drawn by `Dash92Widget/DriveLiveActivity.swift`.
+  `LiveActivityBridge` keeps it in step with the recording trip (updates ≥2 s
+  apart unless an alert/DTC count changes) and ends it with the trip. iOS only
+  lets activities **start in the foreground**: a trip that began in the
+  background gets its activity on the next `scenePhase == .active`. Demo mode
+  drives it too. `NSSupportsLiveActivities` is in `Dash92-Info.plist`.
+- Dashboard notices also go out as local notifications (`NoticeNotifier` in
+  `Alerts.swift`) when the app isn't active, one per kind (replaced, not
+  stacked). Not `.timeSensitive`: personal dev teams can't get that entitlement.
+
+## Simulator sample data
+
+`DemoData` seeds ~4 weeks of commutes (São Paulo grid route, both directions)
+plus weekend runs at 1 Hz, and four full-to-full tanks, **only in the
+simulator and only into empty stores** — so Trips, Engine health, Fuel and the
+same-route card have data for screenshots. To reseed, delete `trips/`,
+`trips.json`, `fuel_history.json` and `Caches/trip-thumbs` from the sim's
+data container. On a device Demo Mode touches no stored data.
+
 ## Vehicle & ECU profiles
 
 `Dash92/VehicleProfile.swift`: `VehicleStore.shared.profile` (UserDefaults
@@ -159,6 +184,12 @@ JSON) has cylinders, redline (sets the tach scale), shift light, VTEC, and the
 `ECUProfile`. `ECUProfile` carries DTC ignore masks and `unsupported` channels
 (LTFT tile hidden when unsupported). `generic` drops DTC numbers missing from
 `dtcNames`. Tank and injector flow stay in `FuelTracker`.
+
+## Same route
+
+`SameRouteCard` (trip detail) matches other trips whose route thumbnail starts
+and ends within 400 m of this one (same direction, distance within ±25-33%)
+and compares duration and km/L with their average.
 
 ## Trip export
 
