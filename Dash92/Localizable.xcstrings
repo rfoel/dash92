@@ -1,0 +1,2418 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "": {},
+    " · %lld days": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · %lld dias"
+          }
+        }
+      }
+    },
+    " · 1 day": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · 1 dia"
+          }
+        }
+      }
+    },
+    " · recording": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · gravando"
+          }
+        }
+      }
+    },
+    "·": {},
+    "% idle": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "% parado"
+          }
+        }
+      }
+    },
+    "% rich": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "% rico"
+          }
+        }
+      }
+    },
+    "%.1f m · %.2f s · %.2f G max": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$.1f m · %2$.2f s · %3$.2f G max"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$.1f m · %2$.2f s · %3$.2f G máx"
+          }
+        }
+      }
+    },
+    "%.2f G max": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.2f G máx"
+          }
+        }
+      }
+    },
+    "%@": {},
+    "%@ %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ %2$@"
+          }
+        }
+      }
+    },
+    "%@ km · %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ km · %2$lld"
+          }
+        }
+      }
+    },
+    "%@ L · %@ km%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ L · %2$@ km%3$@"
+          }
+        }
+      }
+    },
+    "%@: %@ → %@ cc/min (actual %@ L × %@%% vs estimated %@ L)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@: %2$@ → %3$@ cc/min (actual %4$@ L × %5$@%% vs estimated %6$@ L)"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: %2$@ → %3$@ cc/min (real %4$@ L × %5$@%% vs estimado %6$@ L)"
+          }
+        }
+      }
+    },
+    "%@%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@%2$@"
+          }
+        }
+      }
+    },
+    "%lld": {},
+    "%lld attention": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld atenção"
+          }
+        }
+      }
+    },
+    "%lld check": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld verificar"
+          }
+        }
+      }
+    },
+    "%lld fill-ups": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld abastecimentos"
+          }
+        }
+      }
+    },
+    "%lld min": {},
+    "%lld normal": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld normal"
+          }
+        }
+      }
+    },
+    "%lld rpm": {},
+    "%lld samples at %@ Hz": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lld samples at %2$@ Hz"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld amostras a %2$@ Hz"
+          }
+        }
+      }
+    },
+    "%lld trips": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld viagens"
+          }
+        }
+      }
+    },
+    "°C — warming up": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "°C — aquecendo"
+          }
+        }
+      }
+    },
+    "≈ %@": {},
+    "0 – 100 km/h": {},
+    "0–100 km/h": {},
+    "1 trip": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 viagem"
+          }
+        }
+      }
+    },
+    "100 – 0 km/h (braking)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "100 – 0 km/h (frenagem)"
+          }
+        }
+      }
+    },
+    "100–0 km/h": {},
+    "½": {},
+    "Advance": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avanço"
+          }
+        }
+      }
+    },
+    "All channels, for spreadsheets": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos os canais, para planilhas"
+          }
+        }
+      }
+    },
+    "Almost all good": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quase tudo em ordem"
+          }
+        }
+      }
+    },
+    "Alternator charging": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carga do alternador"
+          }
+        }
+      }
+    },
+    "Arm 0–100": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Armar 0–100"
+          }
+        }
+      }
+    },
+    "Arm 100–0": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Armar 100–0"
+          }
+        }
+      }
+    },
+    "Attention": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atenção"
+          }
+        }
+      }
+    },
+    "Average": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Média"
+          }
+        }
+      }
+    },
+    "average %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "média %@"
+          }
+        }
+      }
+    },
+    "average %@ km/L": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "média %@ km/L"
+          }
+        }
+      }
+    },
+    "avg km/h": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "km/h média"
+          }
+        }
+      }
+    },
+    "Battery": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bateria"
+          }
+        }
+      }
+    },
+    "Battery before cranking": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bateria antes da partida"
+          }
+        }
+      }
+    },
+    "Battery out of range — %@ V": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bateria fora da faixa — %@ V"
+          }
+        }
+      }
+    },
+    "Battery voltage as seen by the ECU. Engine running (alternator charging): 13.5–14.5 V. Below 11.5 V = not charging enough; above 15.5 V = alternator overcharging.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tensão da bateria vista pelo ECU. Motor ligado (alternador carregando): 13,5–14,5 V. Abaixo de 11,5 V = carga insuficiente; acima de 15,5 V = sobrecarga do alternador."
+          }
+        }
+      }
+    },
+    "Battery with engine running": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bateria com motor ligado"
+          }
+        }
+      }
+    },
+    "behind the wheel": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ao volante"
+          }
+        }
+      }
+    },
+    "Best": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Melhor"
+          }
+        }
+      }
+    },
+    "Calibrate flow automatically": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calibrar vazão automaticamente"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        }
+      }
+    },
+    "Car": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carro"
+          }
+        }
+      }
+    },
+    "cc/min": {},
+    "Check": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verificar"
+          }
+        }
+      }
+    },
+    "Check Engine": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check Engine"
+          }
+        }
+      }
+    },
+    "Check engine — %lld code(s) stored": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check engine — %lld código(s) gravado(s)"
+          }
+        }
+      }
+    },
+    "Check the service manual": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consulte o manual de serviço"
+          }
+        }
+      }
+    },
+    "Clear": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limpar"
+          }
+        }
+      }
+    },
+    "Clear all codes stored in the ECU?": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar todos os códigos gravados no ECU?"
+          }
+        }
+      }
+    },
+    "Clear codes": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar códigos"
+          }
+        }
+      }
+    },
+    "Close cursor": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fechar cursor"
+          }
+        }
+      }
+    },
+    "Closed loop": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Malha fechada"
+          }
+        }
+      }
+    },
+    "Closed tanks show up here.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tanques fechados aparecem aqui."
+          }
+        }
+      }
+    },
+    "Code %lld · Honda OBD1": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código %lld · OBD1 Honda"
+          }
+        }
+      }
+    },
+    "Collecting data": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coletando dados"
+          }
+        }
+      }
+    },
+    "Connect": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectar"
+          }
+        }
+      }
+    },
+    "Connected": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectado"
+          }
+        }
+      }
+    },
+    "Connecting…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectando…"
+          }
+        }
+      }
+    },
+    "Correct": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrigir"
+          }
+        }
+      }
+    },
+    "Current km on the dash": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "km atual do painel"
+          }
+        }
+      }
+    },
+    "Current odometer (km)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hodômetro atual (km)"
+          }
+        }
+      }
+    },
+    "current session": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sessão atual"
+          }
+        }
+      }
+    },
+    "Current tank": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tanque atual"
+          }
+        }
+      }
+    },
+    "Cylinders": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cilindros"
+          }
+        }
+      }
+    },
+    "D16Y8 (tested)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "D16Y8 (testado)"
+          }
+        }
+      }
+    },
+    "Date": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data"
+          }
+        }
+      }
+    },
+    "Debug Log": {},
+    "Delete": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excluir"
+          }
+        }
+      }
+    },
+    "Delete this fill-up": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excluir este abastecimento"
+          }
+        }
+      }
+    },
+    "Delete this fill-up? The previous tank resumes counting from where it stopped.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excluir este abastecimento? O tanque anterior volta a contar de onde parou."
+          }
+        }
+      }
+    },
+    "DEMO": {},
+    "Demo Mode": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo demo"
+          }
+        }
+      }
+    },
+    "Detected ID": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID detectado"
+          }
+        }
+      }
+    },
+    "Device": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dispositivo"
+          }
+        }
+      }
+    },
+    "Devices": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dispositivos"
+          }
+        }
+      }
+    },
+    "Diamond = stretch with a partial fill-up, measured between two full tanks.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Losango = trecho com abastecimento parcial, medido entre dois tanques cheios."
+          }
+        }
+      }
+    },
+    "Disconnected": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desconectado"
+          }
+        }
+      }
+    },
+    "Distance ÷ fuel estimated from the injectors on each trip. Short trips and traffic pull it down.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Distância ÷ combustível estimado pelos bicos injetores em cada viagem. Viagens curtas e com trânsito puxam para baixo."
+          }
+        }
+      }
+    },
+    "Drove without the app? Correct the km here — the fuel used over that distance is taken from the tank using your average economy.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rodou sem o app? Corrija a km aqui — o combustível gasto no percurso é descontado do tanque usando sua média de consumo."
+          }
+        }
+      }
+    },
+    "duration": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "duração"
+          }
+        }
+      }
+    },
+    "E": {},
+    "Each app session writes a file here.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada sessão do app grava um arquivo aqui."
+          }
+        }
+      }
+    },
+    "Economy per tank": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consumo por tanque"
+          }
+        }
+      }
+    },
+    "ECU": {},
+    "ECU %@": {},
+    "ECU not responding": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ECU sem resposta"
+          }
+        }
+      }
+    },
+    "Electrical": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elétrica"
+          }
+        }
+      }
+    },
+    "Engine": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motor"
+          }
+        }
+      }
+    },
+    "Engine (ECT)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motor (ECT)"
+          }
+        }
+      }
+    },
+    "Engine coolant temperature. Normal once warm: 80–95 °C. Above 105 °C means overheating.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temperatura do líquido de arrefecimento do motor. Normal depois de aquecido: 80–95 °C. Acima de 105 °C indica superaquecimento."
+          }
+        }
+      }
+    },
+    "Engine health": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saúde do motor"
+          }
+        }
+      }
+    },
+    "Engine this trip": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motor nesta viagem"
+          }
+        }
+      }
+    },
+    "Enter how much you added and the dash km so economy is exact.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informe quanto abasteceu e a km do painel para o consumo ficar exato."
+          }
+        }
+      }
+    },
+    "Enter the current odometer reading from the dash. The app keeps it updated as you drive (you can correct it later in Fuel).": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digite a quilometragem atual do painel. O app passa a atualizar conforme você anda (dá pra corrigir depois em Combustível)."
+          }
+        }
+      }
+    },
+    "Error": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error"
+          }
+        }
+      }
+    },
+    "est. km/L": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "km/L est."
+          }
+        }
+      }
+    },
+    "est. litres": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "litros est."
+          }
+        }
+      }
+    },
+    "Estimated economy": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consumo estimado"
+          }
+        }
+      }
+    },
+    "Expected: 13.7–14.5 V": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esperado: 13,7–14,5 V"
+          }
+        }
+      }
+    },
+    "Export": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportar"
+          }
+        }
+      }
+    },
+    "F": {},
+    "Filled to the top": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completei o tanque"
+          }
+        }
+      }
+    },
+    "Filled up": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abasteci"
+          }
+        }
+      }
+    },
+    "Forget": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esquecer"
+          }
+        }
+      }
+    },
+    "From a cold start to 80 °C. Only shown for cold starts. If it keeps getting longer, the thermostat may be sticking open.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Da partida a frio até 80 °C. Só aparece em partidas a frio. Ficando cada vez mais longo, a válvula termostática pode estar travando aberta."
+          }
+        }
+      }
+    },
+    "Frozen data (ECU)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dados congelados (ECU)"
+          }
+        }
+      }
+    },
+    "Fuel": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Combustível"
+          }
+        }
+      }
+    },
+    "Generic OBD1": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OBD1 genérico"
+          }
+        }
+      }
+    },
+    "GPS route, for maps and Strava": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trajeto GPS, para mapas e Strava"
+          }
+        }
+      }
+    },
+    "Grey bands: the ECU stopped responding and the data froze — left out of the charts.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faixas cinza: o ECU parou de responder e os dados ficaram congelados — fora dos gráficos."
+          }
+        }
+      }
+    },
+    "Healthy engine": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motor saudável"
+          }
+        }
+      }
+    },
+    "Healthy: 12.2 V or more": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saudável: 12,2 V ou mais"
+          }
+        }
+      }
+    },
+    "Highest engine temperature in the trip. Normal is 85–100 °C, with the fan holding it in traffic. Above 105 °C is overheating.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maior temperatura do motor na viagem. O normal é 85–100 °C, com a ventoinha segurando no trânsito. Acima de 105 °C é superaquecimento."
+          }
+        }
+      }
+    },
+    "Highest knock sensor signal. Isolated spikes are normal; a steady rise means knock (bad fuel, lean mixture or carbon build-up).": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maior sinal do sensor de detonação. Picos isolados são normais; uma subida consistente indica detonação (combustível ruim, mistura pobre ou carbonização)."
+          }
+        }
+      }
+    },
+    "Highest voltage with the engine running (dot) and the range down to the lowest (bar, includes the cranking dip). The alternator should reach 13.7–14.5 V; below that it isn't charging the battery, above it may be overcharging (regulator).": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maior tensão com o motor ligado (ponto) e a faixa até a menor (barra, inclui a queda da partida). O alternador deve chegar a 13,7–14,5 V; abaixo disso não carrega a bateria, acima pode estar sobrecarregando (regulador)."
+          }
+        }
+      }
+    },
+    "History": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Histórico"
+          }
+        }
+      }
+    },
+    "Ideal: ±5% · concerning beyond ±10%": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ideal: ±5% · preocupante além de ±10%"
+          }
+        }
+      }
+    },
+    "Ideal: close to 50%": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ideal: perto de 50%"
+          }
+        }
+      }
+    },
+    "idle": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "parado"
+          }
+        }
+      }
+    },
+    "Idle MAP (warm)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MAP na lenta (quente)"
+          }
+        }
+      }
+    },
+    "Idle time": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo parado"
+          }
+        }
+      }
+    },
+    "Idle vacuum": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vácuo na marcha lenta"
+          }
+        }
+      }
+    },
+    "Ignition": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ignição"
+          }
+        }
+      }
+    },
+    "Ignition advance — how many degrees before top dead center the spark fires. The ECU varies it with rpm and load. Negative advance (retard) suggests knock or a problem.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avanço de ignição — quantos graus antes do ponto morto superior a centelha acontece. O ECU varia conforme rotação e carga. Avanço negativo (atraso) sugere detonação ou problema."
+          }
+        }
+      }
+    },
+    "Ignition retarded — %@°": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ignição atrasada — %@°"
+          }
+        }
+      }
+    },
+    "in VTEC": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "em VTEC"
+          }
+        }
+      }
+    },
+    "Injector": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Injetor"
+          }
+        }
+      }
+    },
+    "Injector flow": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vazão do bico"
+          }
+        }
+      }
+    },
+    "Injector flow turns injection time into litres. With calibration on, each full tank adjusts it to the real fuel used.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A vazão do bico converte o tempo de injeção em litros. Com a calibração ligada, cada tanque cheio ajusta o valor pelo combustível real."
+          }
+        }
+      }
+    },
+    "Injector open time per cycle (pulse width). Grows with load and rpm. Above 12 ms the injectors are near their limit.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo de abertura dos bicos injetores por ciclo (largura de pulso). Cresce com carga e rotação. Acima de 12 ms os bicos estão perto do limite."
+          }
+        }
+      }
+    },
+    "Instant mixture correction, averaged with the engine warm in closed loop. Should stay close to 0%.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correção instantânea de mistura, média com o motor quente em malha fechada. Deve ficar perto de 0%."
+          }
+        }
+      }
+    },
+    "Intake (IAT)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Admissão (IAT)"
+          }
+        }
+      }
+    },
+    "Intake air temperature. Colder air is denser and makes more power. It rises in stop-and-go traffic from engine bay heat. Above 65 °C is abnormal.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temperatura do ar admitido pelo motor. Ar mais frio é mais denso e rende mais potência. Sobe em trânsito parado pelo calor do cofre. Acima de 65 °C é anormal."
+          }
+        }
+      }
+    },
+    "Intake air too hot — %lld °C": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ar de admissão muito quente — %lld °C"
+          }
+        }
+      }
+    },
+    "Intake and load": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Admissão e carga"
+          }
+        }
+      }
+    },
+    "Intake manifold absolute pressure — measures engine load. Idle: ~250–350 mbar. Wide open throttle: close to 1000 mbar (atmospheric pressure). Outside 100–1050 mbar points to a faulty sensor.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pressão absoluta no coletor de admissão — mede a carga do motor. Marcha lenta: ~250–350 mbar. Acelerador no fundo: perto de 1000 mbar (pressão atmosférica). Fora de 100–1050 mbar indica sensor com problema."
+          }
+        }
+      }
+    },
+    "km": {},
+    "km driven": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "km rodados"
+          }
+        }
+      }
+    },
+    "km logged": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "km gravados"
+          }
+        }
+      }
+    },
+    "km of range": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "km de autonomia"
+          }
+        }
+      }
+    },
+    "km/h": {},
+    "km/L": {},
+    "Knock (peak)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detonação (pico)"
+          }
+        }
+      }
+    },
+    "Knock sensor voltage. Block vibration becomes an electrical signal — values climbing hard under load mean knock (lean mixture, too much advance or bad fuel).": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tensão do sensor de detonação (knock). Vibração do bloco vira sinal elétrico — valores subindo forte sob carga indicam detonação (mistura pobre, avanço demais ou combustível ruim)."
+          }
+        }
+      }
+    },
+    "L": {},
+    "Last": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última"
+          }
+        }
+      }
+    },
+    "Last calibration — %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última calibração — %@"
+          }
+        }
+      }
+    },
+    "Later": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Depois"
+          }
+        }
+      }
+    },
+    "Latest reading of each indicator · %lld of %lld trips with data": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Latest reading of each indicator · %1$lld of %2$lld trips with data"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última leitura de cada indicador · %1$lld de %2$lld viagens com dados"
+          }
+        }
+      }
+    },
+    "litres": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "litros"
+          }
+        }
+      }
+    },
+    "Litres added": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Litros abastecidos"
+          }
+        }
+      }
+    },
+    "litres used": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "litros usados"
+          }
+        }
+      }
+    },
+    "Load": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carga"
+          }
+        }
+      }
+    },
+    "Load older": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carregar mais antigos"
+          }
+        }
+      }
+    },
+    "Loading telemetry…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carregando telemetria…"
+          }
+        }
+      }
+    },
+    "Long-term fuel trim — the correction the ECU has learned over time. Close to 0% is healthy; a persistently high value points to a mechanical problem (chronically rich or lean).": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correção de mistura de longo prazo — ajuste aprendido pelo ECU ao longo do tempo. Perto de 0% é saudável; valor alto persistente aponta problema mecânico (mistura rica ou pobre crônica)."
+          }
+        }
+      }
+    },
+    "Long-term fuel trim (LTFT)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correção de longo prazo (LTFT)"
+          }
+        }
+      }
+    },
+    "Looking for nearby adapters…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscando adaptadores por perto…"
+          }
+        }
+      }
+    },
+    "Low fuel — %@ L left": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Combustível baixo — %@ L restantes"
+          }
+        }
+      }
+    },
+    "LTFT (engine warm)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LTFT (motor quente)"
+          }
+        }
+      }
+    },
+    "Manifold pressure at idle, engine warm. Lower = more vacuum. The absolute value depends on altitude; compare with the car's own history — rising over time suggests a vacuum leak, retarded timing or wear.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pressão no coletor em marcha lenta, motor quente. Mais baixo = mais vácuo. O valor absoluto depende da altitude; compare com o histórico do próprio carro — subindo com o tempo sugere entrada falsa de ar, ponto atrasado ou desgaste."
+          }
+        }
+      }
+    },
+    "max": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "máx"
+          }
+        }
+      }
+    },
+    "max ECT": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ECT máx"
+          }
+        }
+      }
+    },
+    "max km/h": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "km/h máx"
+          }
+        }
+      }
+    },
+    "max rpm": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "rpm máx"
+          }
+        }
+      }
+    },
+    "Max temperature": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temperatura máxima"
+          }
+        }
+      }
+    },
+    "Measuring…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medindo…"
+          }
+        }
+      }
+    },
+    "min": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mín"
+          }
+        }
+      }
+    },
+    "min %@ (includes cranking)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mín %@ (inclui a partida)"
+          }
+        }
+      }
+    },
+    "Misfire": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falha de combustão"
+          }
+        }
+      }
+    },
+    "Misfire on cylinder(s) %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Misfire no(s) cilindro(s) %@"
+          }
+        }
+      }
+    },
+    "Misfire per cylinder. \"OK\" = none; numbers show which cylinders are misfiring — plug, wire, injector or compression.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falha de combustão (misfire) por cilindro. \"OK\" = nenhum; números indicam quais cilindros estão falhando — vela, cabo, bico ou compressão."
+          }
+        }
+      }
+    },
+    "Mixture": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mistura"
+          }
+        }
+      }
+    },
+    "Mixture correction the ECU has learned, with the engine warm. Close to 0% is ideal; constantly positive = lean (vacuum leak, weak pump), negative = rich (leaking injector, O2 sensor).": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajuste de mistura que o ECU aprendeu, com o motor quente. Perto de 0% é o ideal; positivo constante = mistura pobre (entrada falsa de ar, bomba fraca), negativo = rica (bico pingando, sonda)."
+          }
+        }
+      }
+    },
+    "More options": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mais opções"
+          }
+        }
+      }
+    },
+    "Name": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome"
+          }
+        }
+      }
+    },
+    "No adapter": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum adaptador"
+          }
+        }
+      }
+    },
+    "No codes": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem códigos"
+          }
+        }
+      }
+    },
+    "No devices yet.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum dispositivo ainda."
+          }
+        }
+      }
+    },
+    "No GPS track": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem trilha GPS"
+          }
+        }
+      }
+    },
+    "No logs": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem logs"
+          }
+        }
+      }
+    },
+    "No runs yet.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma medição ainda."
+          }
+        }
+      }
+    },
+    "No tanks logged. Tap “Filled up” after refuelling.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum tanque registrado. Toque em “Abasteci” depois de abastecer."
+          }
+        }
+      }
+    },
+    "No telemetry in this trip.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem telemetria nesta viagem."
+          }
+        }
+      }
+    },
+    "No trips": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma viagem"
+          }
+        }
+      }
+    },
+    "No trips yet": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem viagens ainda"
+          }
+        }
+      }
+    },
+    "Normal: 85–100 °C": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normal: 85–100 °C"
+          }
+        }
+      }
+    },
+    "O2 sensor": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonda O2"
+          }
+        }
+      }
+    },
+    "OBD1 Bluetooth LE adapter (DX-BT04-E module). Classic-Bluetooth-only adapters don't show up on iPhone.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adaptador OBD1 Bluetooth LE (módulo DX-BT04-E). Adaptadores só com Bluetooth clássico não aparecem no iPhone."
+          }
+        }
+      }
+    },
+    "Odometer": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hodômetro"
+          }
+        }
+      }
+    },
+    "of %@ L": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "de %@ L"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "On: filled to the brim. Off: partial fill-up (by amount) — economy is calculated between two full tanks.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ligado: encheu até a boca. Desligado: abastecimento parcial (por valor) — o consumo é calculado entre dois tanques cheios."
+          }
+        }
+      }
+    },
+    "Out of range": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fora de alcance"
+          }
+        }
+      }
+    },
+    "Overheating — ECT %lld °C": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Superaquecimento — ECT %lld °C"
+          }
+        }
+      }
+    },
+    "Oxygen sensor voltage (in the exhaust). In closed loop (CL) it swings between ~0.1 V and ~0.9 V — swinging is a sign of health. CL = ECU trimming the mixture from the sensor; OL (open loop) = fixed tables (cold engine or wide open throttle).": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tensão da sonda lambda (sensor de oxigênio no escape). Em malha fechada (CL) oscila entre ~0,1 V e ~0,9 V — oscilar é sinal de saúde. CL = ECU corrigindo mistura pela sonda; OL (malha aberta) = tabelas fixas (motor frio ou acelerador no fundo)."
+          }
+        }
+      }
+    },
+    "partial": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "parcial"
+          }
+        }
+      }
+    },
+    "Peak knock": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pico de detonação"
+          }
+        }
+      }
+    },
+    "Performance": {},
+    "Profile": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perfil"
+          }
+        }
+      }
+    },
+    "Raw log, incl. ECU RAM": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log bruto, com a RAM do ECU"
+          }
+        }
+      }
+    },
+    "Ready — go past 100 km/h and brake to a stop": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pronto — passe de 100 km/h e freie até parar"
+          }
+        }
+      }
+    },
+    "Ready — stop the car and accelerate": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pronto — pare o carro e acelere"
+          }
+        }
+      }
+    },
+    "Reconnect": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconectar"
+          }
+        }
+      }
+    },
+    "RECORDING": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GRAVANDO"
+          }
+        }
+      }
+    },
+    "Redline": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faixa vermelha"
+          }
+        }
+      }
+    },
+    "ref": {},
+    "Reset to D16Y8 defaults": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurar padrão do D16Y8"
+          }
+        }
+      }
+    },
+    "rpm": {},
+    "s": {},
+    "Save": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salvar"
+          }
+        }
+      }
+    },
+    "Scan": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar"
+          }
+        }
+      }
+    },
+    "Scanning…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscando…"
+          }
+        }
+      }
+    },
+    "Sensor readings at the moment the code was stored. OBD1 doesn't store rpm.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leituras dos sensores no momento em que o código foi gravado. O OBD1 não guarda a rotação."
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes"
+          }
+        }
+      }
+    },
+    "Share of closed-loop time the O2 sensor read rich. A healthy sensor swings and stays near 50%; far from that means a lazy sensor or a skewed mixture.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parcela do tempo em malha fechada em que a sonda indicou mistura rica. Uma sonda saudável oscila e fica perto de 50%; muito longe disso indica sonda lenta ou mistura deslocada."
+          }
+        }
+      }
+    },
+    "Share of time with the engine running and the car stopped (traffic, warm-up). Explains much of the variation in economy.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parcela do tempo com o motor ligado e o carro parado (trânsito, aquecimento). Explica boa parte da variação de consumo."
+          }
+        }
+      }
+    },
+    "Shift light": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shift light"
+          }
+        }
+      }
+    },
+    "Short-term fuel trim — how much the ECU is correcting fuel right now, guided by the O2 sensor. Close to 0% is ideal; beyond ±10% means the mixture is off (vacuum leak, dirty injector, weak sensor).": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correção de mistura de curto prazo — quanto o ECU está corrigindo o combustível agora, guiado pela sonda O2. Perto de 0% é o ideal; acima de ±10% indica mistura fora do esperado (vazamento de vácuo, bico sujo, sonda fraca)."
+          }
+        }
+      }
+    },
+    "Short-term fuel trim (STFT)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correção de curto prazo (STFT)"
+          }
+        }
+      }
+    },
+    "Shows every channel. Hides trouble codes that don't exist in Honda's OBD1 list (bits that are set on healthy ECUs).": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra todos os canais. Esconde códigos de falha que não existem na lista OBD1 da Honda (bits que vêm ligados em ECUs saudáveis)."
+          }
+        }
+      }
+    },
+    "since %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "desde %@"
+          }
+        }
+      }
+    },
+    "Skip": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pular"
+          }
+        }
+      }
+    },
+    "Something to check": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Algo para verificar"
+          }
+        }
+      }
+    },
+    "Speed": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velocidade"
+          }
+        }
+      }
+    },
+    "Speed and rpm": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velocidade e rotação"
+          }
+        }
+      }
+    },
+    "STFT (engine warm)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "STFT (motor quente)"
+          }
+        }
+      }
+    },
+    "Stop": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parar"
+          }
+        }
+      }
+    },
+    "t": {},
+    "Tank": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tanque"
+          }
+        }
+      }
+    },
+    "Tank level %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nível do tanque %@"
+          }
+        }
+      }
+    },
+    "Temperatures": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temperaturas"
+          }
+        }
+      }
+    },
+    "The app reconnects to the saved adapter by itself whenever the ignition turns on.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O app reconecta sozinho ao adaptador salvo sempre que a ignição liga."
+          }
+        }
+      }
+    },
+    "The ECU has no trouble codes stored.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O ECU não tem códigos de falha gravados."
+          }
+        }
+      }
+    },
+    "The redline sets the tachometer scale. The shift light beeps once per pull above its rpm.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A faixa vermelha define a escala do conta-giros. O shift light apita uma vez por esticada acima da rotação dele."
+          }
+        }
+      }
+    },
+    "The reference car (Civic EG, D16Y8). Masks the DTC bits known to be set on a healthy ECU and hides LTFT, BARO and ELD, which this ECU doesn't fill.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O carro de referência (Civic EG, D16Y8). Mascara os bits de DTC que vêm ligados num ECU saudável e esconde LTFT, BARO e ELD, que esse ECU não preenche."
+          }
+        }
+      }
+    },
+    "These indicators appear as the app records trips with full telemetry (5 Hz). Older trips don't have these measurements.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estes indicadores aparecem conforme o app grava viagens com a telemetria completa (5 Hz). Viagens antigas não têm essas medidas."
+          }
+        }
+      }
+    },
+    "Throttle (TPS)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acelerador (TPS)"
+          }
+        }
+      }
+    },
+    "Throttle plate position. 0% = foot off the pedal, 100% = wide open throttle.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posição da borboleta do acelerador. 0% = pé fora do pedal, 100% = acelerador no fundo."
+          }
+        }
+      }
+    },
+    "Trips": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viagens"
+          }
+        }
+      }
+    },
+    "Trips are recorded automatically while the app is connected to the car.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viagens são gravadas automaticamente enquanto o app está conectado ao carro."
+          }
+        }
+      }
+    },
+    "Trouble codes": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Códigos de falha"
+          }
+        }
+      }
+    },
+    "Typical: up to 12 min": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Típico: até 12 min"
+          }
+        }
+      }
+    },
+    "Unknown code": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código desconhecido"
+          }
+        }
+      }
+    },
+    "Update odometer": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atualizar hodômetro"
+          }
+        }
+      }
+    },
+    "Used to estimate consumption from injector pulse width. Stock D16Y8: 45 L tank, 240 cc/min injectors.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usados para estimar o consumo pela largura de pulso dos bicos. D16Y8 original: tanque de 45 L, bicos de 240 cc/min."
+          }
+        }
+      }
+    },
+    "Vehicle": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veículo"
+          }
+        }
+      }
+    },
+    "Voltage with the key on, before cranking — shows the battery's resting health. Dropping trip after trip means the battery is losing capacity.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tensão com a chave ligada, antes de dar a partida — mostra a saúde da bateria em repouso. Caindo viagem após viagem, a bateria está perdendo capacidade."
+          }
+        }
+      }
+    },
+    "VTEC": {},
+    "Waiting for data": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aguardando dados"
+          }
+        }
+      }
+    },
+    "Warm-up from %@°": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aquecimento desde %@°"
+          }
+        }
+      }
+    },
+    "Warm-up time": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo de aquecimento"
+          }
+        }
+      }
+    },
+    "Custom icon": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ícone personalizado"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

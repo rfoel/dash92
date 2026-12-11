@@ -1,0 +1,8 @@
+.DS_Store
+xcuserdata/
+DerivedData/
+build/
+*.xcresult
+
+# Personal app icon (e.g. licensed art); see README
+Dash92/Assets.xcassets/AppIcon-Local.appiconset/
