@@ -39,14 +39,16 @@ and `-landscape YES` rotates; `-screenshots YES` skips the warmup and hides bann
 
 ## Tests
 
-`Tests/run.sh` — compiles the pure `Dash92/KLineParser.swift` with
-`Tests/KLineParserTests/main.swift` via plain `swiftc` (no Xcode test target)
-and replays K-line RX captured from a car (`Tests/fixtures/`), incl. the
-ignition-off 0x00 flood. Run it after touching the parser.
+`Tests/run.sh` — compiles the pure `Dash92/KLineParser.swift` and
+`Dash92/ECUDecoder.swift` with `Tests/*/main.swift` via plain `swiftc` (no
+Xcode test target) and replays K-line RX captured from a car
+(`Tests/fixtures/`), incl. the ignition-off 0x00 flood. Run it after touching
+the parser or any formula/DTC/freeze-frame decoding.
 
 ## OBD1 protocol — the critical gotchas
 
-Full RAM map + formulas live in `Dash92/ECUManager.swift`.
+Formulas, DTC and freeze-frame decoding live in `Dash92/ECUDecoder.swift`
+(pure, tested); polling and the RAM snapshot in `Dash92/ECUManager.swift`.
 
 - **K-line is half-duplex — ONE command in flight at a time.** Firing commands
   without waiting makes the second collide with the in-flight response and
