@@ -8,6 +8,9 @@ extension Color {
     nonisolated static let brand = Color(UIColor { $0.userInterfaceStyle == .dark
         ? UIColor(hex: 0xB8BEC7) : UIColor(hex: 0x3A3F47) })
 
+    /// Dashboard background while VTEC is engaged.
+    nonisolated static let vtecRed = Color(hex: 0x9E0B14)
+
     /// Text on a `brand` fill (the background colour, so it inverts too).
     nonisolated static let brandLabel = Color(UIColor.systemBackground)
 

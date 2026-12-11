@@ -386,7 +386,16 @@ struct ContentView: View {
                     .padding(.top, 10)
             }
         }
-        .background { DashboardBackground() }
+        .background {
+            ZStack {
+                DashboardBackground()
+                // VTEC engaged: the whole dashboard flips to flat red.
+                if ecu.data.vtec && !showWarmup {
+                    Color.vtecRed.ignoresSafeArea().transition(.opacity)
+                }
+            }
+            .animation(.easeOut(duration: 0.12), value: ecu.data.vtec)
+        }
         .alert(infoTile?.label ?? "", isPresented: .init(
             get: { infoTile != nil },
             set: { if !$0 { infoTile = nil } }
@@ -461,25 +470,27 @@ struct ContentView: View {
 
     // MARK: Cluster page — RPM dial | key info | speed dial
 
+    /// Red accents turn white while the VTEC background is red.
+    private var hot: Color { ecu.data.vtec ? .white : .red }
+
     private var rpmDial: some View {
         ZStack {
             DialGauge(value: ecu.data.rpm, maxValue: vehicle.tachMaxRpm, redlineFrom: vehicle.redlineRpm,
                       minorStep: 250, majorStep: 1000, labelStep: 1000, labelDivisor: 1000,
-                      sides: [sideGauges[0], sideGauges[1]])
+                      sides: [sideGauges[0], sideGauges[1]], hot: hot)
             VStack(spacing: 0) {
                 Text("\(Int(ecu.data.rpm))")
                     .font(.system(size: 34, weight: .heavy))
                     .monospacedDigit()
                     .contentTransition(.numericText())
-                    .foregroundStyle(ecu.data.rpm >= vehicle.redlineRpm ? Color.red : Color.primary)
+                    .foregroundStyle(ecu.data.rpm >= vehicle.redlineRpm ? hot : Color.primary)
                 Text("rpm")
                     .font(.caption.weight(.semibold))
                     .foregroundStyle(.secondary)
                 if vehicle.hasVTEC {
                     Text("VTEC")
                         .font(.system(size: 10, weight: .black).width(.expanded).italic())
-                        .foregroundStyle(ecu.data.vtec ? AnyShapeStyle(.red) : AnyShapeStyle(.quaternary))
-                        .shadow(color: ecu.data.vtec ? .red.opacity(0.7) : .clear, radius: 6)
+                        .foregroundStyle(ecu.data.vtec ? AnyShapeStyle(hot) : AnyShapeStyle(.quaternary))
                         .padding(.top, 8)
                 }
             }
@@ -490,7 +501,7 @@ struct ContentView: View {
         ZStack {
             DialGauge(value: ecu.data.speedKmh, maxValue: 180,
                       minorStep: 5, majorStep: 20, labelStep: 20, labelDivisor: 1,
-                      sides: [sideGauges[2], sideGauges[3]])
+                      sides: [sideGauges[2], sideGauges[3]], hot: hot)
             VStack(spacing: 0) {
                 Text("\(Int(ecu.data.speedKmh))")
                     .font(.system(size: 40, weight: .heavy))
@@ -652,6 +663,8 @@ struct DialGauge: View {
     let labelStep: Double
     var labelDivisor: Double = 1
     var sides: [SideGauge] = []
+    /// Needle/redline colour: red, or white over the red VTEC background.
+    var hot: Color = .red
 
     private let startAngle = 135.0  // degrees; sweep 270° clockwise
     private let sweep = 270.0
@@ -744,7 +757,7 @@ struct DialGauge: View {
                             startAngle: .degrees(startAngle + sweep * redline / maxValue),
                             endAngle: .degrees(startAngle + sweep),
                             clockwise: false)
-                context.stroke(band, with: .color(.red.opacity(0.85)),
+                context.stroke(band, with: .color(hot.opacity(0.85)),
                                style: StrokeStyle(lineWidth: 6, lineCap: .butt))
             }
 
@@ -757,7 +770,7 @@ struct DialGauge: View {
                 line.move(to: point(a, inner))
                 line.addLine(to: point(a, radius - 2))
                 let isRed = redlineFrom.map { tick >= $0 } ?? false
-                let color: Color = isRed ? .red : (isMajor ? .primary : Color(.systemGray3))
+                let color: Color = isRed ? hot : (isMajor ? .primary : Color(.systemGray3))
                 context.stroke(line, with: .color(color),
                                style: StrokeStyle(lineWidth: isMajor ? 2.5 : 1, lineCap: .round))
             }
@@ -769,7 +782,7 @@ struct DialGauge: View {
                 context.draw(
                     Text("\(Int(tick / labelDivisor))")
                         .font(.system(size: 13, weight: .bold))
-                        .foregroundStyle(isRed ? Color.red : Color.primary.opacity(0.75)),
+                        .foregroundStyle(isRed ? hot : Color.primary.opacity(0.75)),
                     at: point(a, radius - 32)
                 )
             }
@@ -780,8 +793,8 @@ struct DialGauge: View {
             var needle = Path()
             needle.move(to: point(na, radius * 0.52))
             needle.addLine(to: point(na, radius - 8))
-            context.addFilter(.shadow(color: .red.opacity(0.9), radius: 5))
-            context.stroke(needle, with: .color(.red),
+            context.addFilter(.shadow(color: hot.opacity(0.9), radius: 5))
+            context.stroke(needle, with: .color(hot),
                            style: StrokeStyle(lineWidth: 4, lineCap: .round))
         }
         .aspectRatio(sides.isEmpty ? 1 : 1.26, contentMode: .fit)
