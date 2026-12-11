@@ -10,6 +10,7 @@ struct FuelView: View {
     @State private var fillLiters = ""
     @State private var fillOdo = ""
     @State private var fillFull = true
+    @State private var showSetup = false
 
     /// One point per full-to-full group (partial top-ups folded in).
     private struct GroupPoint: Identifiable {
@@ -132,6 +133,9 @@ struct FuelView: View {
                 }
             }
             .sheet(isPresented: $confirmFill) { fillSheet }
+            .sheet(isPresented: $showSetup) {
+                FuelSetupView(fuel: fuel).presentationDetents([.medium, .large])
+            }
             .confirmationDialog("Delete this fill-up? The previous tank resumes counting from where it stopped.",
                                 isPresented: $confirmUndo, titleVisibility: .visible) {
                 Button("Delete", role: .destructive) { fuel.deleteCurrentSession() }
@@ -197,9 +201,17 @@ struct FuelView: View {
                         .frame(maxWidth: .infinity, alignment: .leading)
                 }
             } else {
-                Text("No tanks logged. Tap “Filled up” after refuelling.")
+                Text("No tank open. Set the current level from the fuel gauge, or tap “Filled up” after refuelling.")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
+                Button {
+                    showSetup = true
+                } label: {
+                    Label("Set current level", systemImage: "gauge.with.dots.needle.33percent")
+                        .frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.glass)
+                .controlSize(.large)
             }
 
             HStack(spacing: 10) {

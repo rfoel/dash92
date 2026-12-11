@@ -13,8 +13,7 @@ struct ContentView: View {
     @State private var showDebugLog = false
     @State private var showVehicle = false
     @State private var infoTile: TileSpec?
-    @State private var showOdoPrompt = false
-    @State private var odoInput = ""
+    @State private var showFuelSetup = false
     @State private var page = 0
 
     var body: some View {
@@ -32,24 +31,16 @@ struct ContentView: View {
                     // Never let the screen sleep mid-drive.
                     UIApplication.shared.isIdleTimerDisabled = (newState == .connected)
 
-                    // First real connection: seed the virtual odometer.
-                    if newState == .connected, ecu.fuel.odometerKm == nil,
-                       ecu.connectedName != "Demo" {
-                        showOdoPrompt = true
+                    // First real connection: seed the odometer and fuel level.
+                    if newState == .connected, ecu.connectedName != "Demo",
+                       ecu.fuel.odometerKm == nil || ecu.fuel.current == nil,
+                       !UserDefaults.standard.bool(forKey: FuelSetupView.deferredKey) {
+                        showFuelSetup = true
                     }
                 }
-                .alert("Odometer", isPresented: $showOdoPrompt) {
-                    TextField("Current km on the dash", text: $odoInput)
-                        .keyboardType(.numberPad)
-                    Button("Save") {
-                        if let km = Double(odoInput.replacingOccurrences(of: ".", with: "")) {
-                            ecu.fuel.setOdometer(km)
-                        }
-                        odoInput = ""
-                    }
-                    Button("Later", role: .cancel) { odoInput = "" }
-                } message: {
-                    Text("Enter the current odometer reading from the dash. The app keeps it updated as you drive (you can correct it later in Fuel).")
+                .sheet(isPresented: $showFuelSetup) {
+                    FuelSetupView(fuel: ecu.fuel)
+                        .presentationDetents([.medium, .large])
                 }
                 .navigationTitle("")
                 .navigationBarTitleDisplayMode(.inline)
@@ -103,7 +94,7 @@ struct ContentView: View {
     }
 
     #if DEBUG
-    /// `-screen trips|health|fuel|device|vehicle|dtc|log|performance` opens that
+    /// `-screen trips|health|fuel|fuelsetup|device|vehicle|dtc|log|performance` opens that
     /// screen on launch and `-landscape YES` rotates, for simulator screenshots.
     private func openDebugScreen() {
         let defaults = UserDefaults.standard
@@ -117,6 +108,7 @@ struct ContentView: View {
             case "trips": showTrips = true
             case "health": showHealth = true
             case "fuel": showFuel = true
+            case "fuelsetup": showFuelSetup = true
             case "device": showDevices = true
             case "vehicle": showVehicle = true
             case "dtc": showDTCs = true

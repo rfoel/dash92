@@ -148,6 +148,20 @@ final class FuelTracker: ObservableObject {
         save()
     }
 
+    /// First setup: open a tank at the level the driver reads off the gauge,
+    /// so remaining fuel and range work before the first fill-up. No-op while
+    /// a tank is already open.
+    func startTracking(levelL: Double) {
+        guard current == nil else { return }
+        let level = min(max(levelL, 0), tankSizeL)
+        sessions.append(TankSession(id: UUID(), startDate: Date(), endDate: nil,
+                                    fuelUsedL: 0, distanceKm: 0, tankSizeL: tankSizeL,
+                                    startOdometerKm: odometerKm,
+                                    startFuelL: level >= tankSizeL ? nil : level))
+        lastTick = nil
+        save()
+    }
+
     /// After a full fill-up: compare the injector estimate with the litres
     /// actually burned over the group since the previous full fill-up, and
     /// nudge `injectorFlowCcMin` halfway toward the value that would have
