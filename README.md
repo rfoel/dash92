@@ -8,6 +8,12 @@ a gauge cluster, sensor tiles, check-engine codes, fuel use and trip logs.
 OBD1 ECU (K-line) → BLE adapter → iPhone (Dash92)
 ```
 
+<p align="center">
+  <img src="docs/dashboard-portrait.png" alt="Dash92 dashboard in portrait" width="280">
+  <br>
+  <img src="docs/dashboard-landscape.png" alt="Dash92 dashboard in landscape" width="640">
+</p>
+
 > Not affiliated with or endorsed by Honda Motor Co. "Honda" and "VTEC" are
 > trademarks of their respective owners and are used here only to describe
 > compatibility.

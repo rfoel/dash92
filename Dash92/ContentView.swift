@@ -315,9 +315,16 @@ struct ContentView: View {
     }
 
     private var showWarmup: Bool {
-        ecu.state == .connected && !ecu.warmedUp
+        !Self.screenshotMode && ecu.state == .connected && !ecu.warmedUp
             && ecu.data.ectC != nil && ecu.data.rpm > 0
     }
+
+    /// DEBUG `-screenshots YES`: no warmup screen, no banners (README shots).
+    #if DEBUG
+    private static let screenshotMode = UserDefaults.standard.bool(forKey: "screenshots")
+    #else
+    private static let screenshotMode = false
+    #endif
 
     @ViewBuilder
     private var dashboardView: some View {
@@ -336,7 +343,7 @@ struct ContentView: View {
             // taps/drags aren't swallowed by the page controller underneath.
             GlassEffectContainer(spacing: 6) {
                 VStack(spacing: 6) {
-                    ForEach(ecu.notices) { notice in
+                    ForEach(Self.screenshotMode ? [] : ecu.notices) { notice in
                         NoticeBanner(notice: notice) { ecu.dismissNotice(notice) }
                             .transition(.move(edge: .top).combined(with: .opacity))
                     }

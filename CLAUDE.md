@@ -34,7 +34,7 @@ xcrun simctl launch <sim-id> com.1e3.dash92
 
 Screenshots via `xcrun simctl io <id> screenshot out.png`. In DEBUG,
 `-screen trips|health|fuel|device|dtc|log|performance` opens a screen on launch
-and `-landscape YES` rotates. Demo warmup screen lasts ~40s (ECT climbs to
+and `-landscape YES` rotates; `-screenshots YES` skips the warmup and hides banners. Demo warmup screen lasts ~40s (ECT climbs to
 80 °C) before the dashboard shows.
 
 ## Tests
