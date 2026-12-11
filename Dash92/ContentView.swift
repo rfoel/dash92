@@ -33,6 +33,10 @@ struct ContentView: View {
                     // Never let the screen sleep mid-drive.
                     UIApplication.shared.isIdleTimerDisabled = (newState == .connected)
 
+                    // Lets dashboard warnings reach a locked phone mid-drive.
+                    if newState == .connected, ecu.connectedName != "Demo" {
+                        NoticeNotifier.requestAuthorization()
+                    }
                     // First real connection: seed the odometer and fuel level.
                     if newState == .connected, ecu.connectedName != "Demo",
                        ecu.fuel.odometerKm == nil || ecu.fuel.current == nil,

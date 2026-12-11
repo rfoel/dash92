@@ -1,4 +1,6 @@
 import AVFoundation
+import UIKit
+import UserNotifications
 
 /// Sine-wave beeper on an AVAudioEngine with a .playback session, so alerts
 /// sound even with the ringer switch on silent (system sounds don't).
@@ -95,5 +97,33 @@ final class AlertCenter {
                 lowFuelArmed = true
             }
         }
+    }
+}
+
+/// Posts dashboard notices (overheating, misfire, battery, low fuel, check
+/// engine) as local notifications while the app runs in the background —
+/// e.g. phone locked in a mount while a trip records. In the foreground the
+/// banner on the dashboard is enough.
+@MainActor
+final class NoticeNotifier {
+    static func requestAuthorization() {
+        UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound]) { _, _ in }
+    }
+
+    func post(kind: String, text: String, critical: Bool) {
+        guard UIApplication.shared.applicationState != .active else { return }
+        let content = UNMutableNotificationContent()
+        content.title = critical ? String(localized: "Engine warning") : "Dash92"
+        content.body = text
+        content.sound = .default
+        // Not .timeSensitive: that needs an entitlement personal teams can't get.
+        content.interruptionLevel = .active
+        // One per kind: a repeat replaces the previous one instead of stacking.
+        let request = UNNotificationRequest(identifier: "notice-\(kind)", content: content, trigger: nil)
+        UNUserNotificationCenter.current().add(request)
+    }
+
+    func clear(kind: String) {
+        UNUserNotificationCenter.current().removeDeliveredNotifications(withIdentifiers: ["notice-\(kind)"])
     }
 }

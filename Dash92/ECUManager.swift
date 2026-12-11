@@ -184,10 +184,14 @@ class ECUManager: NSObject, ObservableObject {
             if active && !activeNoticeKinds.contains(kind) {
                 activeNoticeKinds.insert(kind)
                 notices.append(Notice(kind: kind, text: text, icon: icon, critical: critical))
-                if !isDemo { DebugLog.shared.log("Notice: \(text)") }
+                if !isDemo {
+                    DebugLog.shared.log("Notice: \(text)")
+                    notifier.post(kind: kind, text: text, critical: critical)
+                }
             } else if !active && activeNoticeKinds.contains(kind) {
                 activeNoticeKinds.remove(kind)
                 notices.removeAll { $0.kind == kind }
+                notifier.clear(kind: kind)
             }
         }
 
@@ -220,6 +224,7 @@ class ECUManager: NSObject, ObservableObject {
     private let alerts = AlertCenter()
     private let widget = WidgetBridge()
     private let live = LiveActivityBridge()
+    private let notifier = NoticeNotifier()
     private var demoStart = Date()
     private var demoKm = 0.0
     @Published var state: ConnectionState = .idle
