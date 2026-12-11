@@ -2680,6 +2680,336 @@
           }
         }
       }
+    },
+    "Idle speed": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Marcha lenta"
+          }
+        }
+      }
+    },
+    "ECU target %@ rpm. Far off means the idle control (IACV) can't hold it: dirty throttle body, vacuum leak or a sticky IACV.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alvo da ECU: %@ rpm. Muito longe disso, o controle de marcha lenta (IACV) não está conseguindo segurar: corpo de borboleta sujo, entrada falsa de ar ou IACV travando."
+          }
+        }
+      }
+    },
+    "A warm OBD1 Honda idles around 700-900 rpm with no load.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um Honda OBD1 quente fica em torno de 700-900 rpm em marcha lenta, sem carga."
+          }
+        }
+      }
+    },
+    "Idle stability": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estabilidade da lenta"
+          }
+        }
+      }
+    },
+    "How much the rpm wanders. A hunting or rough idle points to a vacuum leak, ignition or IACV trouble.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quanto o giro oscila. Lenta instável ou falhando indica entrada falsa de ar, ignição ou IACV."
+          }
+        }
+      }
+    },
+    "Manifold pressure, lower = more vacuum. A healthy engine sits around 250-400 mbar at idle (a bit higher at altitude).": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pressão no coletor, menor = mais vácuo. Um motor saudável fica em torno de 250-400 mbar na lenta (um pouco mais em altitude)."
+          }
+        }
+      }
+    },
+    "Average in closed loop. Positive = the ECU is adding fuel (lean), negative = removing (rich).": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Média em malha fechada. Positivo = a ECU está adicionando combustível (pobre), negativo = tirando (rica)."
+          }
+        }
+      }
+    },
+    "The correction the ECU has learned. Close to zero is ideal.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A correção que a ECU aprendeu. Perto de zero é o ideal."
+          }
+        }
+      }
+    },
+    "open loop": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "malha aberta"
+          }
+        }
+      }
+    },
+    "The ECU stayed in open loop most of the time, so it isn't using the O2 sensor. Normal right after a start; warm and idling it should be closed.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A ECU ficou em malha aberta quase o tempo todo, então não está usando a sonda. Normal logo após a partida; quente e em lenta deveria estar em malha fechada."
+          }
+        }
+      }
+    },
+    "%@ switches / 10 s": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ trocas / 10 s"
+          }
+        }
+      }
+    },
+    "How often the sensor flips between rich and lean. A healthy one switches several times per 10 s; a slow or flat one is lazy or dead.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quantas vezes a sonda alterna entre rica e pobre. Uma sonda boa troca várias vezes a cada 10 s; lenta ou parada indica sonda preguiçosa ou morta."
+          }
+        }
+      }
+    },
+    "Should be 13.7-14.5 V with the engine running. Lower: alternator or belt; higher: voltage regulator.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deve ficar em 13,7-14,5 V com o motor ligado. Abaixo: alternador ou correia; acima: regulador de tensão."
+          }
+        }
+      }
+    },
+    "Misfires": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falhas de ignição"
+          }
+        }
+      }
+    },
+    "No cylinder flagged a misfire during the test.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum cilindro registrou falha durante o teste."
+          }
+        }
+      }
+    },
+    "Check plugs, wires, injector and compression on the flagged cylinders.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifique velas, cabos, bico e compressão dos cilindros marcados."
+          }
+        }
+      }
+    },
+    "The ECU has no stored codes.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A ECU não tem códigos gravados."
+          }
+        }
+      }
+    },
+    "See Trouble codes for what each one means.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veja em Códigos de falha o que cada um significa."
+          }
+        }
+      }
+    },
+    "Check-up": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check-up"
+          }
+        }
+      }
+    },
+    "Warm idle test": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teste em lenta, motor quente"
+          }
+        }
+      }
+    },
+    "Park, let the engine reach operating temperature and leave it idling with no load (A/C and lights off). It takes about 30 seconds and pauses whenever a condition is lost.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estacione, deixe o motor chegar na temperatura de trabalho e em marcha lenta sem carga (ar e faróis desligados). Leva uns 30 segundos e pausa sempre que uma condição deixa de valer."
+          }
+        }
+      }
+    },
+    "Connected to the ECU": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectado à ECU"
+          }
+        }
+      }
+    },
+    "Engine warm (80 °C or more)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motor quente (80 °C ou mais)"
+          }
+        }
+      }
+    },
+    "Idling, foot off the pedal": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Em lenta, pé fora do acelerador"
+          }
+        }
+      }
+    },
+    "Standing still": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parado"
+          }
+        }
+      }
+    },
+    "Recording…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gravando…"
+          }
+        }
+      }
+    },
+    "Paused: waiting for the conditions above": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pausado: aguardando as condições acima"
+          }
+        }
+      }
+    },
+    "All good": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tudo em ordem"
+          }
+        }
+      }
+    },
+    "Demo data": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dados de demonstração"
+          }
+        }
+      }
+    },
+    "Run again": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rodar de novo"
+          }
+        }
+      }
+    },
+    "Start": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciar"
+          }
+        }
+      }
+    },
+    "Run a check-up": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fazer um check-up"
+          }
+        }
+      }
+    },
+    "30 seconds at warm idle: idle, vacuum, trims, O2, charging, misfires": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 segundos em lenta com o motor quente: lenta, vácuo, correções, sonda, carga, falhas"
+          }
+        }
+      }
     }
   },
   "version": "1.0"

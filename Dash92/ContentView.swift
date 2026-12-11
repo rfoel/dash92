@@ -9,6 +9,7 @@ struct ContentView: View {
     @State private var showDevices = false
     @State private var showTrips = false
     @State private var showHealth = false
+    @State private var showCheckup = false
     @State private var showPerformance = false
     @State private var showDebugLog = false
     @State private var showVehicle = false
@@ -65,8 +66,11 @@ struct ContentView: View {
                     TripsView(trips: ecu.trips, injectorFlowCcMin: ecu.fuel.injectorFlowCcMin)
                         .landscapeChrome()
                 }
+                .navigationDestination(isPresented: $showCheckup) {
+                    CheckupView(ecu: ecu).landscapeChrome()
+                }
                 .navigationDestination(isPresented: $showHealth) {
-                    EngineHealthView(logger: ecu.trips).landscapeChrome()
+                    EngineHealthView(logger: ecu.trips, ecu: ecu).landscapeChrome()
                 }
                 .navigationDestination(isPresented: $showPerformance) {
                     PerformanceView(ecu: ecu).landscapeChrome()
@@ -100,7 +104,7 @@ struct ContentView: View {
     }
 
     #if DEBUG
-    /// `-screen trips|health|fuel|fuelsetup|device|vehicle|dtc|log|performance` opens that
+    /// `-screen trips|health|checkup|fuel|fuelsetup|device|vehicle|dtc|log|performance` opens that
     /// screen on launch and `-landscape YES` rotates, for simulator screenshots.
     private func openDebugScreen() {
         let defaults = UserDefaults.standard
@@ -113,6 +117,7 @@ struct ContentView: View {
             switch screen {
             case "trips": showTrips = true
             case "health": showHealth = true
+            case "checkup": showCheckup = true
             case "fuel": showFuel = true
             case "fuelsetup": showFuelSetup = true
             case "device": showDevices = true

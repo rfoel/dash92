@@ -73,6 +73,8 @@ struct StatusPill: View {
     var body: some View {
         Label(text ?? status.label, systemImage: status.icon)
             .font(.caption.weight(.semibold))
+            .lineLimit(1)
+            .fixedSize()
             .foregroundStyle(status == .neutral ? AnyShapeStyle(.secondary) : AnyShapeStyle(status.color))
             .padding(.horizontal, 9)
             .padding(.vertical, 4)

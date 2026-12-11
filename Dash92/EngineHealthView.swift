@@ -170,6 +170,7 @@ enum HealthMetric: String, CaseIterable, Identifiable {
 struct EngineHealthView: View {
     /// Not observed: the logger publishes at 5 Hz while recording.
     let logger: TripLogger
+    let ecu: ECUManager
     @State private var trips: [TripSummary] = []
     @State private var loaded = false
     @Environment(\.verticalSizeClass) private var vSizeClass
@@ -194,6 +195,7 @@ struct EngineHealthView: View {
             let empty = HealthMetric.allCases.filter { points($0).isEmpty }
             VStack(spacing: 14) {
                 summary(withData)
+                checkupLink
                 if !withData.isEmpty {
                     let columns = vSizeClass == .compact
                         ? [GridItem(.flexible(), spacing: 14, alignment: .top), GridItem(.flexible(), spacing: 14, alignment: .top)]
@@ -224,6 +226,31 @@ struct EngineHealthView: View {
             #endif
         }
         }
+    }
+
+    private var checkupLink: some View {
+        NavigationLink {
+            CheckupView(ecu: ecu).landscapeChrome()
+        } label: {
+            HStack(spacing: 12) {
+                Image(systemName: "stethoscope")
+                    .font(.title2)
+                    .foregroundStyle(Color.brand)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Run a check-up")
+                        .font(.headline)
+                    Text("30 seconds at warm idle: idle, vacuum, trims, O2, charging, misfires")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                }
+                Spacer()
+                Image(systemName: "chevron.right")
+                    .foregroundStyle(.tertiary)
+            }
+            .contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+        .glassCard()
     }
 
     @ViewBuilder
