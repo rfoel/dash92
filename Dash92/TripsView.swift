@@ -81,7 +81,7 @@ private struct TripsTotals: View {
         HStack(spacing: 0) {
             Metric(value: Fmt.num(km), label: String(localized: "km logged"), size: 32)
                 .frame(maxWidth: .infinity, alignment: .leading)
-            Metric(value: "\(trips.count)", label: "viagens", size: 32)
+            Metric(value: "\(trips.count)", label: String(localized: "trips"), size: 32)
                 .frame(maxWidth: .infinity, alignment: .leading)
             Metric(value: Fmt.duration(hours), label: String(localized: "behind the wheel"), size: 32)
                 .frame(maxWidth: .infinity, alignment: .leading)
@@ -133,7 +133,7 @@ struct TripRow: View {
                 }
                 HStack(spacing: 14) {
                     Metric(value: Fmt.num(trip.distanceKm, 1), label: "km", size: 22)
-                    Metric(value: Fmt.duration(trip.duration), label: "tempo", size: 22)
+                    Metric(value: Fmt.duration(trip.duration), label: String(localized: "time"), size: 22)
                     Metric(value: Fmt.num(trip.duration > 60 ? trip.avgSpeedKmh : nil), label: "km/h", size: 22)
                     if let kmPerL {
                         Metric(value: Fmt.num(kmPerL, 1), label: "km/L", size: 22)
