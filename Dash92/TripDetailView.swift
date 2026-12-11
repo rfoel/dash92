@@ -14,10 +14,13 @@ struct TripDetailView: View, Equatable {
     let trip: TripSummary
     let fileURL: URL
     let injectorFlowCcMin: Double
+    /// Other trips, for the same-route comparison.
+    var routeCandidates: [RouteCandidate] = []
 
     @State private var series: TripSeries?
     @State private var scrub = ScrubState()
     @State private var exports: [TripExport.Format: URL] = [:]
+    @State private var sameRoute: [TripSummary] = []
     @Environment(\.verticalSizeClass) private var vSizeClass
 
     /// The parent list re-renders while a trip records; skip unless this trip changed.
@@ -70,6 +73,7 @@ struct TripDetailView: View, Equatable {
                 TripData.series(at: url, injectorFlowCcMin: flow)
             }.value
             series = loaded
+            sameRoute = await SameRouteCard.matches(for: trip, url: url, in: routeCandidates)
             let start = trip.start
             exports = await Task.detached(priority: .utility) {
                 var out: [TripExport.Format: URL] = [:]
@@ -154,6 +158,9 @@ struct TripDetailView: View, Equatable {
             headline.frame(maxWidth: .infinity, alignment: .leading)
         }
         summaryCard
+        if !sameRoute.isEmpty {
+            SameRouteCard(trip: trip, others: sameRoute)
+        }
         engineCard
         if let series {
             if series.channels.isEmpty {

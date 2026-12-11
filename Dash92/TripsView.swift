@@ -64,7 +64,9 @@ struct TripsView: View {
     @ViewBuilder
     private func detail(_ id: UUID) -> some View {
         if let trip = trips.trips.first(where: { $0.id == id }) {
-            TripDetailView(trip: trip, fileURL: trips.fileURL(for: trip), injectorFlowCcMin: injectorFlowCcMin)
+            TripDetailView(trip: trip, fileURL: trips.fileURL(for: trip), injectorFlowCcMin: injectorFlowCcMin,
+                           routeCandidates: trips.trips.filter { $0.demo == trip.demo }
+                               .map { RouteCandidate(trip: $0, url: trips.fileURL(for: $0)) })
                 .equatable()
                 .landscapeChrome()
         }
