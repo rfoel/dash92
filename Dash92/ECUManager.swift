@@ -219,6 +219,9 @@ class ECUManager: NSObject, ObservableObject {
     let trips = TripLogger()
     private let alerts = AlertCenter()
     private let widget = WidgetBridge()
+    private let live = LiveActivityBridge()
+    private var demoStart = Date()
+    private var demoKm = 0.0
     @Published var state: ConnectionState = .idle
     @Published var devices: [(CBPeripheral, String)] = []
     @Published var errorMessage: String?
@@ -371,6 +374,8 @@ class ECUManager: NSObject, ObservableObject {
         connectedName = "Demo"
         state = .connected
         demoT = 0
+        demoStart = Date()
+        demoKm = 0
         dtcs = [14, 21]   // sample codes so the check-engine UI can be previewed
         freezeFrame = FreezeFrame(vssKmh: 62, ectC: 88, iatC: 41, mapMbar: 640,
                                   tpsPct: 34, batteryV: 14.1, injMs: 5.2, o2V: 0.74,
@@ -407,10 +412,12 @@ class ECUManager: NSObject, ObservableObject {
                 d.knockV = 0.08 + 0.05 * abs(sin(t * 3)) + throttle * 0.15
                 d.misfireCylinders = []
                 self.data = d
+                self.demoKm += d.speedKmh * 0.1 / 3600
                 if self.ecuID == nil { self.ecuID = "01 4A 30 30 33" }
                 self.alerts.evaluate(d, fuelRemainingL: self.fuel.remainingL)
                 self.evaluateNotices(d)
                 if let ect = d.ectC, ect >= 80 { self.warmedUp = true }
+                self.updateLiveActivity()
             }
         }
     }
@@ -446,6 +453,7 @@ class ECUManager: NSObject, ObservableObject {
         connectTimeout = nil
         isDemo = false
         updateWidget(force: true)
+        updateLiveActivity()
     }
 
     /// Refreshes the home/lock screen widget's snapshot. Without `force` it's
@@ -454,6 +462,22 @@ class ECUManager: NSObject, ObservableObject {
         guard !isDemo else { return }
         widget.publish(engineOn: state == .connected && trips.isRecording,
                        data: data, dtcs: dtcs, fuel: fuel, trips: trips, force: force)
+    }
+
+    /// Mirrors the recording trip into the Lock Screen / Dynamic Island
+    /// Live Activity (throttled in the bridge). Ends it when the trip ends.
+    func updateLiveActivity() {
+        let trip = trips.trips.last { $0.end == nil }
+        // Demo drives it too, so it can be tried without the car.
+        let recording = state == .connected && (isDemo || trips.isRecording)
+        let notice = notices.first(where: \.critical) ?? notices.first
+        live.sync(recording: recording, tripStart: isDemo ? demoStart : trip?.start, state: .init(
+            speedKmh: Int(data.speedKmh), rpm: Int(data.rpm),
+            ectC: data.ectC.map { Int($0) },
+            fuelL: fuel.remainingL, tankL: fuel.current?.tankSizeL ?? fuel.tankSizeL,
+            distanceKm: isDemo ? demoKm : trip?.distanceKm ?? 0,
+            dtcCount: dtcs.count,
+            alert: notice?.text, alertCritical: notice?.critical ?? false))
     }
 
     private func startPolling() {
@@ -481,6 +505,7 @@ class ECUManager: NSObject, ObservableObject {
         trips.endTrip()
         data = ECUData()
         updateWidget(force: true)
+        updateLiveActivity()
     }
 
     /// Sends the next command if the line is free.
@@ -534,6 +559,7 @@ class ECUManager: NSObject, ObservableObject {
         evaluateNotices(d)
         if let ect = d.ectC, ect >= 80 { warmedUp = true }
         updateWidget()
+        updateLiveActivity()
     }
 
     /// Queues a single main-block read (manual debug trigger).

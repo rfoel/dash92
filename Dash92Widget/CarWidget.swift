@@ -10,6 +10,7 @@ import WidgetKit
 struct EGWidgetBundle: WidgetBundle {
     var body: some Widget {
         CarWidget()
+        DriveLiveActivity()
     }
 }
 

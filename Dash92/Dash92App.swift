@@ -23,6 +23,9 @@ struct Dash92App: App {
             // refresh the widget on the way in and out (foreground reloads
             // don't count against WidgetKit's budget).
             if phase != .inactive { ecu.updateWidget(force: true) }
+            // A trip that started in the background gets its Live Activity
+            // now: activities can only be requested from the foreground.
+            if phase == .active { ecu.updateLiveActivity() }
         }
     }
 }
