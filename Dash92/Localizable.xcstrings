@@ -2640,6 +2640,46 @@
           }
         }
       }
+    },
+    "Open a GitHub issue": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir uma issue no GitHub"
+          }
+        }
+      }
+    },
+    "Share the latest log": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compartilhar o último log"
+          }
+        }
+      }
+    },
+    "Report my ECU": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reportar minha ECU"
+          }
+        }
+      }
+    },
+    "Running a different engine or ECU? The issue comes filled with the ECU ID and a raw RAM dump. Attach the log, ideally from a drive with the engine warm.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outro motor ou outra ECU? A issue já vem com o ID da ECU e um dump da RAM. Anexe o log, de preferência de um trajeto com o motor quente."
+          }
+        }
+      }
     }
   },
   "version": "1.0"

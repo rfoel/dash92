@@ -178,7 +178,7 @@ class ECUManager: NSObject, ObservableObject {
     private var demoT = 0.0
     /// Demo drives the UI from fake data only — it must persist nothing:
     /// no trip files, no fuel mutation, no debug-log lines.
-    private var isDemo = false
+    private(set) var isDemo = false
     private var userDisconnected = false
     private let savedIDKey = "ble.savedPeripheralID"
     private let savedNameKey = "ble.savedPeripheralName"
