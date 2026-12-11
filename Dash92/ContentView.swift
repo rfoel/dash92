@@ -389,12 +389,12 @@ struct ContentView: View {
         .background {
             ZStack {
                 DashboardBackground()
-                // VTEC engaged: the whole dashboard flips to flat red.
-                if ecu.data.vtec && !showWarmup {
-                    Color.vtecRed.ignoresSafeArea().transition(.opacity)
-                }
+                // VTEC engaged: the whole dashboard fades to flat red.
+                Color.vtecRed
+                    .opacity(ecu.data.vtec && !showWarmup ? 1 : 0)
+                    .ignoresSafeArea()
             }
-            .animation(.easeOut(duration: 0.12), value: ecu.data.vtec)
+            .animation(Self.vtecFade(ecu.data.vtec), value: ecu.data.vtec)
         }
         .alert(infoTile?.label ?? "", isPresented: .init(
             get: { infoTile != nil },
@@ -472,18 +472,26 @@ struct ContentView: View {
 
     /// Red accents turn white while the VTEC background is red.
     private var hot: Color { ecu.data.vtec ? .white : .red }
+    private var vtecMix: Double { ecu.data.vtec ? 1 : 0 }
+
+    /// Quick fade in when VTEC engages, slower fade out when it drops.
+    static func vtecFade(_ on: Bool) -> Animation {
+        on ? .easeIn(duration: 0.25) : .easeOut(duration: 0.6)
+    }
 
     private var rpmDial: some View {
         ZStack {
             DialGauge(value: ecu.data.rpm, maxValue: vehicle.tachMaxRpm, redlineFrom: vehicle.redlineRpm,
                       minorStep: 250, majorStep: 1000, labelStep: 1000, labelDivisor: 1000,
-                      sides: [sideGauges[0], sideGauges[1]], hot: hot)
+                      sides: [sideGauges[0], sideGauges[1]], vtecMix: vtecMix)
+                .animation(Self.vtecFade(ecu.data.vtec), value: ecu.data.vtec)
             VStack(spacing: 0) {
                 Text("\(Int(ecu.data.rpm))")
                     .font(.system(size: 34, weight: .heavy))
                     .monospacedDigit()
                     .contentTransition(.numericText())
                     .foregroundStyle(ecu.data.rpm >= vehicle.redlineRpm ? hot : Color.primary)
+                    .animation(Self.vtecFade(ecu.data.vtec), value: ecu.data.vtec)
                 Text("rpm")
                     .font(.caption.weight(.semibold))
                     .foregroundStyle(.secondary)
@@ -491,6 +499,7 @@ struct ContentView: View {
                     Text("VTEC")
                         .font(.system(size: 10, weight: .black).width(.expanded).italic())
                         .foregroundStyle(ecu.data.vtec ? AnyShapeStyle(hot) : AnyShapeStyle(.quaternary))
+                        .animation(Self.vtecFade(ecu.data.vtec), value: ecu.data.vtec)
                         .padding(.top, 8)
                 }
             }
@@ -501,7 +510,8 @@ struct ContentView: View {
         ZStack {
             DialGauge(value: ecu.data.speedKmh, maxValue: 180,
                       minorStep: 5, majorStep: 20, labelStep: 20, labelDivisor: 1,
-                      sides: [sideGauges[2], sideGauges[3]], hot: hot)
+                      sides: [sideGauges[2], sideGauges[3]], vtecMix: vtecMix)
+                .animation(Self.vtecFade(ecu.data.vtec), value: ecu.data.vtec)
             VStack(spacing: 0) {
                 Text("\(Int(ecu.data.speedKmh))")
                     .font(.system(size: 40, weight: .heavy))
@@ -654,7 +664,7 @@ struct SideGauge {
 /// Automotive dial: 270° sweep, minor/major ticks, optional redline band and
 /// floating needle. `sides` (0 or 2) draws full-height curved meters hugging
 /// each side of the dial — left climbs 138°→222°, right climbs 42°→−42°.
-struct DialGauge: View {
+struct DialGauge: View, Animatable {
     let value: Double
     let maxValue: Double
     var redlineFrom: Double?
@@ -663,8 +673,16 @@ struct DialGauge: View {
     let labelStep: Double
     var labelDivisor: Double = 1
     var sides: [SideGauge] = []
-    /// Needle/redline colour: red, or white over the red VTEC background.
-    var hot: Color = .red
+    /// 0 = red needle/redline, 1 = white (over the red VTEC background).
+    /// Animatable, so the Canvas colours fade along with the background.
+    var vtecMix: Double = 0
+
+    var animatableData: Double {
+        get { vtecMix }
+        set { vtecMix = newValue }
+    }
+
+    private var hot: Color { Color.red.mix(with: .white, by: vtecMix) }
 
     private let startAngle = 135.0  // degrees; sweep 270° clockwise
     private let sweep = 270.0
