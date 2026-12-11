@@ -12,7 +12,6 @@ struct ContentView: View {
     @State private var showPerformance = false
     @State private var showDebugLog = false
     @State private var showVehicle = false
-    @AppStorage("useLocalIcon") private var useLocalIcon = false
     @State private var infoTile: TileSpec?
     @State private var showOdoPrompt = false
     @State private var odoInput = ""
@@ -185,12 +184,6 @@ struct ContentView: View {
                 present { showVehicle = true }
             } label: {
                 Label("Vehicle", systemImage: "car.side")
-            }
-            if AppIcon.hasLocal {
-                Toggle(isOn: $useLocalIcon) {
-                    Label("Custom icon", systemImage: "app.badge")
-                }
-                .onChange(of: useLocalIcon) { _, on in AppIcon.set(on ? AppIcon.local : nil) }
             }
             Divider()
             Button {
@@ -999,23 +992,4 @@ extension View {
 
 #Preview {
     ContentView()
-}
-
-/// Optional gitignored `AppIcon-Local` icon set (see README).
-enum AppIcon {
-    static let local = "AppIcon-Local"
-
-    static let hasLocal: Bool = {
-        let icons = Bundle.main.infoDictionary?["CFBundleIcons"] as? [String: Any]
-        let alternates = icons?["CFBundleAlternateIcons"] as? [String: Any]
-        return alternates?[local] != nil
-    }()
-
-    static func set(_ name: String?) {
-        let app = UIApplication.shared
-        guard app.supportsAlternateIcons, app.alternateIconName != name else { return }
-        app.setAlternateIconName(name) { error in
-            if let error { DebugLog.shared.log("Icon change failed: \(error.localizedDescription)") }
-        }
-    }
 }

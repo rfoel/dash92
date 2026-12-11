@@ -2402,16 +2402,6 @@
           }
         }
       }
-    },
-    "Custom icon": {
-      "localizations": {
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ícone personalizado"
-          }
-        }
-      }
     }
   },
   "version": "1.0"

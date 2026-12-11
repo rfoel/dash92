@@ -64,11 +64,6 @@ Requires Xcode 26 and iOS 26.
 
 Parser tests (no Xcode needed): `Tests/run.sh`.
 
-**Custom icon:** put an icon set named `AppIcon-Local.appiconset` in
-`Dash92/Assets.xcassets/` (it's gitignored) and a "Custom icon" toggle shows
-up in the menu. Handy for art you're licensed to use but can't
-redistribute.
-
 ## Supporting another ECU
 
 `Dash92/VehicleProfile.swift` holds the ECU profiles. If your ECU shows bogus
