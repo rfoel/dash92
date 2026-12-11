@@ -148,6 +148,14 @@ final class FuelTracker: ObservableObject {
         save()
     }
 
+    /// Sample data: replaces an empty history with `sessions`.
+    func seed(_ sessions: [TankSession], odometerKm odo: Double) {
+        guard self.sessions.isEmpty else { return }
+        self.sessions = sessions
+        odometerKm = odo
+        save()
+    }
+
     /// First setup: open a tank at the level the driver reads off the gauge,
     /// so remaining fuel and range work before the first fill-up. No-op while
     /// a tank is already open.

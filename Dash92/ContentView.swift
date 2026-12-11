@@ -21,7 +21,9 @@ struct ContentView: View {
             dashboardView
                 .onAppear {
                     #if targetEnvironment(simulator)
-                    ecu.startDemo()   // no Bluetooth in the simulator
+                    // No Bluetooth in the simulator: sample history + demo data.
+                    DemoData.seedIfEmpty(trips: ecu.trips, fuel: ecu.fuel)
+                    ecu.startDemo()
                     #endif
                     #if DEBUG
                     openDebugScreen()

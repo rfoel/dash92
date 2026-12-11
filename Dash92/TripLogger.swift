@@ -217,6 +217,17 @@ final class TripLogger: NSObject, ObservableObject {
         DebugLog.shared.log("Trip ended")
     }
 
+    /// Adds an already-finished trip (sample data). Stats come from the JSONL.
+    func importTrip(_ summary: TripSummary, jsonl: Data) {
+        var trip = summary
+        try? jsonl.write(to: fileURL(for: trip), options: .atomic)
+        trip.stats = Self.computeStats(jsonl: jsonl, injectorFlowCcMin:
+            UserDefaults.standard.object(forKey: "fuel.injectorFlowCcMin") as? Double ?? 240)
+        trips.append(trip)
+        trips.sort { $0.start < $1.start }
+        saveIndex()
+    }
+
     func deleteTrip(_ trip: TripSummary) {
         try? FileManager.default.removeItem(at: fileURL(for: trip))
         trips.removeAll { $0.id == trip.id }
