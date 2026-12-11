@@ -104,7 +104,7 @@ struct ContentView: View {
     }
 
     #if DEBUG
-    /// `-screen trips|health|checkup|fuel|fuelsetup|device|vehicle|dtc|log|performance` opens that
+    /// `-screen trips|health|checkup|fuel|fuelsetup|device|vehicle|dtc|log|performance|replay` opens that
     /// screen on launch and `-landscape YES` rotates, for simulator screenshots.
     private func openDebugScreen() {
         let defaults = UserDefaults.standard
@@ -125,6 +125,12 @@ struct ContentView: View {
             case "dtc": showDTCs = true
             case "log": showDebugLog = true
             case "performance": showPerformance = true
+            case "replay":
+                if let trip = ecu.trips.trips.last(where: { $0.end != nil }) {
+                    ecu.startReplay(TripData.samples(at: ecu.trips.fileURL(for: trip)),
+                                    title: Fmt.day(trip.start))
+                    ecu.replay?.speed = 16
+                }
             default: break
             }
         }
@@ -366,6 +372,15 @@ struct ContentView: View {
                     .padding(.bottom, 6)
             }
 
+            if ecu.replay != nil {
+                ReplayBar(ecu: ecu)
+                    .frame(maxWidth: 520)
+                    .padding(.horizontal, vSizeClass == .compact ? 62 : 16)
+                    .frame(maxHeight: .infinity, alignment: .bottom)
+                    .padding(.bottom, 40)
+                    .zIndex(1)
+            }
+
             // Fixed corner controls in landscape: they never move; only the
             // TabView content slides underneath them.
             if vSizeClass == .compact && !showWarmup {
@@ -400,6 +415,10 @@ struct ContentView: View {
                     .ignoresSafeArea()
             }
             .animation(Self.vtecFade(ecu.data.vtec), value: ecu.data.vtec)
+        }
+        // A replay started from a trip takes over the dashboard.
+        .onChange(of: ecu.replay != nil) { _, replaying in
+            if replaying { showTrips = false }
         }
         .alert(infoTile?.label ?? "", isPresented: .init(
             get: { infoTile != nil },

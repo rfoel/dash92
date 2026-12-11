@@ -3010,6 +3010,36 @@
           }
         }
       }
+    },
+    "Replay": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replay"
+          }
+        }
+      }
+    },
+    "Close replay": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fechar replay"
+          }
+        }
+      }
+    },
+    "Replay on the dashboard": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reproduzir no painel"
+          }
+        }
+      }
     }
   },
   "version": "1.0"

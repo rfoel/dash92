@@ -64,6 +64,19 @@ struct TripDetailView: View, Equatable {
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
+                Button {
+                    let url = fileURL, title = Fmt.day(trip.start)
+                    Task {
+                        let samples = await Task.detached { TripData.samples(at: url) }.value
+                        ECUManager.shared.startReplay(samples, title: title)
+                    }
+                } label: {
+                    Image(systemName: "play.circle")
+                }
+                .accessibilityLabel("Replay on the dashboard")
+                .disabled(!ECUManager.shared.canReplay)
+            }
+            ToolbarItem(placement: .topBarTrailing) {
                 ShareLink(item: fileURL) { Image(systemName: "square.and.arrow.up") }
             }
         }

@@ -327,6 +327,97 @@ class ECUManager: NSObject, ObservableObject {
         }
     }
 
+    // MARK: - Trip replay
+
+    /// Plays a recorded trip back through the dashboard. Behaves like demo
+    /// (persists nothing, blocks auto-connect) and refuses to start while a
+    /// real ECU is connected.
+    struct Replay: Equatable {
+        var title: String
+        var duration: Double      // seconds
+        var position: Double = 0  // seconds from the first sample
+        var speed: Double = 1
+        var playing = true
+    }
+
+    @Published var replay: Replay?
+    private var replaySamples: [ChartSampleRaw] = []
+    private var replayIndex = 0
+
+    var canReplay: Bool { state != .connected || isDemo }
+
+    func startReplay(_ samples: [ChartSampleRaw], title: String) {
+        guard canReplay, let t0 = samples.first?.t, let t1 = samples.last?.t, t1 > t0 else { return }
+        disconnect()
+        isDemo = true
+        connectedName = String(localized: "Replay")
+        state = .connected
+        warmedUp = true
+        replaySamples = samples
+        replayIndex = 0
+        replay = Replay(title: title, duration: t1 - t0)
+        applyReplaySample()
+        demoTimer = Timer.scheduledTimer(withTimeInterval: 0.1, repeats: true) { [weak self] _ in
+            MainActor.assumeIsolated { self?.tickReplay() }
+        }
+    }
+
+    func stopReplay() {
+        guard replay != nil else { return }
+        disconnect()
+        replay = nil
+        replaySamples = []
+        userDisconnected = false
+        attemptAutoConnect()
+    }
+
+    func seekReplay(to position: Double) {
+        guard var r = replay else { return }
+        r.position = min(max(0, position), r.duration)
+        replay = r
+        replayIndex = 0
+        applyReplaySample()
+    }
+
+    private func tickReplay() {
+        guard var r = replay, r.playing else { return }
+        r.position = min(r.duration, r.position + 0.1 * r.speed)
+        if r.position >= r.duration { r.playing = false }
+        replay = r
+        applyReplaySample()
+    }
+
+    /// Moves to the last sample at or before the current position and shows it.
+    private func applyReplaySample() {
+        guard let r = replay, let t0 = replaySamples.first?.t else { return }
+        let target = t0 + r.position
+        if replayIndex >= replaySamples.count || replaySamples[replayIndex].t > target { replayIndex = 0 }
+        while replayIndex + 1 < replaySamples.count, replaySamples[replayIndex + 1].t <= target {
+            replayIndex += 1
+        }
+        let s = replaySamples[replayIndex]
+        var d = ECUData()
+        d.rpm = s.rpm ?? 0
+        d.speedKmh = s.spd ?? 0
+        d.ectC = s.ect
+        d.iatC = s.iat
+        d.mapMbar = s.map
+        d.tpsPct = s.tps
+        d.batteryV = s.bat
+        d.o2V = s.o2
+        d.injMs = s.inj
+        d.ignAdvDeg = s.ign
+        d.vtec = s.vtec ?? false
+        d.stftPct = s.stft
+        d.ltftPct = s.ltft
+        d.knockV = s.knk
+        d.closedLoop = s.cl ?? false
+        d.loadPct = s.load
+        data = d
+        alerts.evaluate(d, fuelRemainingL: fuel.remainingL)
+        evaluateNotices(d)
+    }
+
     private func resetState() {
         trips.endTrip()
         data = ECUData()
@@ -357,6 +448,8 @@ class ECUManager: NSObject, ObservableObject {
         connectTimeout?.invalidate()
         connectTimeout = nil
         isDemo = false
+        replay = nil
+        replaySamples = []
         updateWidget(force: true)
         updateLiveActivity()
     }
