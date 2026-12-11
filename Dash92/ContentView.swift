@@ -307,7 +307,7 @@ struct ContentView: View {
     private var fuelTile: TileSpec {
         let fuel = ecu.fuel
         return TileSpec(icon: "fuelpump.fill", label: "FUEL",
-                        value: fuel.remainingL.map { String(format: "%.1f", $0) } ?? "--",
+                        value: fuel.remainingL.map { String(format: "%.1f", locale: .current, $0) } ?? "--",
                         unit: "L",
                         fraction: fuel.remainingL.map { $0 / max(fuel.current?.tankSizeL ?? 45, 1) },
                         alert: (fuel.remainingL ?? 99) < 5,
@@ -434,8 +434,8 @@ struct ContentView: View {
             SideGauge(icon: "pedal.accelerator", value: fmt(d.tpsPct, "%.0f"),
                       minLabel: "0", maxLabel: "100 %",
                       fraction: (d.tpsPct ?? 0) / 100),
-            SideGauge(icon: "fuelpump.fill", value: fuel.remainingL.map { String(format: "%.1f", $0) } ?? "--",
-                      minLabel: "0", maxLabel: String(format: "%.0f L", tank),
+            SideGauge(icon: "fuelpump.fill", value: fuel.remainingL.map { String(format: "%.1f", locale: .current, $0) } ?? "--",
+                      minLabel: "0", maxLabel: String(format: "%.0f L", locale: .current, tank),
                       fraction: (fuel.remainingL ?? 0) / max(tank, 1),
                       alert: (fuel.remainingL ?? 99) < 5),
             SideGauge(icon: "gauge.with.dots.needle.bottom.50percent", value: fmt(d.mapMbar, "%.0f"),
@@ -560,7 +560,7 @@ struct ContentView: View {
     }
 
     private func fmt(_ value: Double?, _ format: String) -> String {
-        value.map { String(format: format, $0) } ?? "--"
+        value.map { String(format: format, locale: .current, $0) } ?? "--"
     }
 }
 

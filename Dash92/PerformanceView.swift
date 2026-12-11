@@ -25,7 +25,7 @@ struct PerformanceView: View {
                         Text("km/h")
                             .foregroundStyle(.secondary)
                         if meter.phase != .idle {
-                            Text(String(format: "%.2f s", meter.elapsed))
+                            Text(String(format: "%.2f s", locale: .current, meter.elapsed))
                                 .font(.title3.weight(.semibold))
                                 .monospacedDigit()
                                 .foregroundStyle(.orange)
@@ -41,7 +41,7 @@ struct PerformanceView: View {
                           armedText: String(localized: "Ready — stop the car and accelerate"),
                           kind: .accel0to100)
                 if let best = meter.best0to100 {
-                    row(String(localized: "Best"), String(format: "%.2f s · %.0f m", best.seconds, best.meters))
+                    row(String(localized: "Best"), String(format: "%.2f s · %.0f m", locale: .current, best.seconds, best.meters))
                 }
                 Button(meter.phase == .armedAccel || isRunningAccel ? String(localized: "Cancel") : String(localized: "Arm 0–100")) {
                     if meter.phase == .armedAccel || isRunningAccel {
@@ -58,7 +58,7 @@ struct PerformanceView: View {
                           armedText: String(localized: "Ready — go past 100 km/h and brake to a stop"),
                           kind: .brake100to0)
                 if let best = meter.bestBrake {
-                    row(String(localized: "Best"), String(format: String(localized: "%.1f m · %.2f s · %.2f G max"),
+                    row(String(localized: "Best"), String(format: String(localized: "%.1f m · %.2f s · %.2f G max"), locale: .current,
                                          best.meters, best.seconds, best.maxG))
                 }
                 Button(meter.phase == .armedBrake || isRunningBrake ? String(localized: "Cancel") : String(localized: "Arm 100–0")) {
@@ -80,11 +80,11 @@ struct PerformanceView: View {
                         Text(run.kind == .accel0to100 ? "0–100 km/h" : "100–0 km/h")
                             .font(.subheadline.weight(.semibold))
                         HStack {
-                            Text(String(format: "%.2f s", run.seconds))
+                            Text(String(format: "%.2f s", locale: .current, run.seconds))
                             Text("·")
-                            Text(String(format: "%.0f m", run.meters))
+                            Text(String(format: "%.0f m", locale: .current, run.meters))
                             Text("·")
-                            Text(String(format: String(localized: "%.2f G max"), run.maxG))
+                            Text(String(format: String(localized: "%.2f G max"), locale: .current, run.maxG))
                             Spacer()
                             Text(Self.dateFmt.string(from: run.date))
                         }
@@ -122,8 +122,8 @@ struct PerformanceView: View {
                 .foregroundStyle(.green)
         } else if let last = meter.runs.last(where: { $0.kind == kind }) {
             row(String(localized: "Last"), kind == .accel0to100
-                ? String(format: "%.2f s · %.0f m", last.seconds, last.meters)
-                : String(format: String(localized: "%.1f m · %.2f s · %.2f G max"), last.meters, last.seconds, last.maxG))
+                ? String(format: "%.2f s · %.0f m", locale: .current, last.seconds, last.meters)
+                : String(format: String(localized: "%.1f m · %.2f s · %.2f G max"), locale: .current, last.meters, last.seconds, last.maxG))
         }
     }
 
@@ -166,7 +166,7 @@ struct GMeter: View {
                             y: min(max(g.y / maxG, -1), 1) * r)
                     .animation(.linear(duration: 0.05), value: g.x)
 
-                Text(String(format: "%.2f G", sqrt(g.x * g.x + g.y * g.y)))
+                Text(String(format: "%.2f G", locale: .current, sqrt(g.x * g.x + g.y * g.y)))
                     .font(.caption2.weight(.semibold))
                     .monospacedDigit()
                     .foregroundStyle(.secondary)
