@@ -166,8 +166,9 @@ only), written to a temp folder when a trip opens; `TripDetailView` shares them.
 ## Look
 
 Flat colours, no gradients (app, widget, icon). The only theme is Granada
-Black: accent `Color.brand` (`Shared/Accent.swift`, steel grey so it shows on
-black), widget background `0x1A1B1F`. The app icon is a white Civic EG
+Black: accent `Color.brand` (`Shared/Accent.swift`, dynamic steel: light on
+dark, dark on light; text on a `brand` fill uses `Color.brandLabel`), widget
+background `0x1A1B1F`. The app icon is a white Civic EG
 silhouette centered on that black; there are no paint variants.
 
 ## Conventions

@@ -103,6 +103,7 @@ struct DeviceView: View {
                             ecu.reconnect()
                         } label: {
                             Label("Reconnect", systemImage: "arrow.clockwise")
+                                .foregroundStyle(Color.brandLabel)
                                 .frame(maxWidth: .infinity)
                         }
                         .buttonStyle(.glassProminent)

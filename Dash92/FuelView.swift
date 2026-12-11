@@ -211,7 +211,7 @@ struct FuelView: View {
                 } label: {
                     Label("Filled up", systemImage: "fuelpump.fill")
                         .font(.body.weight(.semibold))
-                        .foregroundStyle(.white)
+                        .foregroundStyle(Color.brandLabel)
                         .frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.glassProminent)
