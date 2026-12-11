@@ -59,8 +59,15 @@ If you try it on another car, please open an issue with your debug log
   (time and economy)
 - **Demo mode**: synthetic data (automatic in the simulator, with sample trip
   and fuel history)
-- **Languages**: English and Brazilian Portuguese (follows the device;
-  English otherwise)
+- **Check-up**: a guided 30-second warm-idle test (idle speed and stability,
+  vacuum, fuel trims, O2 switching, charging, misfires, codes)
+- **Trip replay**: play a recorded trip back on the dashboard (1×–64×, scrub)
+- **Backup**: trips, fuel history and settings in one file, saved anywhere in
+  Files (iCloud Drive included) and restored on another phone
+- **Report my ECU**: opens a prefilled GitHub issue with the ECU ID and a raw
+  RAM dump, to help support other OBD1 ECUs
+- **Languages**: English, Brazilian Portuguese and Spanish (follows the
+  device; English otherwise)
 
 Everything stays on the phone: no account, no server, no analytics.
 

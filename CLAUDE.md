@@ -191,6 +191,22 @@ JSON) has cylinders, redline (sets the tach scale), shift light, VTEC, and the
 and ends within 400 m of this one (same direction, distance within ±25-33%)
 and compares duration and km/L with their average.
 
+## Check-up, replay, backup, ECU report
+
+- `CheckupView`: guided warm-idle test. Samples `ecu.data` at 5 Hz only while
+  connected, ECT ≥ 80, idling and stopped (pauses otherwise) until 150 samples;
+  `Checkup.evaluate` is pure. Entry: Engine health. DEBUG `-checkupStart YES`.
+- Replay: `ECUManager.startReplay` feeds a trip's samples to `data` through the
+  demo timer (`isDemo` = persist nothing, blocks auto-connect); refused while a
+  real ECU is connected. `ReplayBar` sits in the dashboard ZStack. Started from
+  the trip detail toolbar; DEBUG `-screen replay` plays the latest trip.
+- `Backup`: AppleArchive (.aar, LZFSE) of `trips/`, `trips.json`,
+  `fuel_history.json` + `settings.plist` (fuel.* and vehicle.profile defaults),
+  via fileExporter/fileImporter (iCloud Drive through Files; no CloudKit on a
+  personal team). Restore replaces in place, then `ecu.reloadStores()`.
+- `ECUReport`: Vehicle › Report my ECU opens a prefilled issue on
+  rfoel/dash92 (ECU ID, profile, `rawRAMHex`, codes) and shares the latest log.
+
 ## Trip export
 
 `TripExport` turns the JSONL into CSV (every channel but `raw`) or GPX (GPS
@@ -206,9 +222,11 @@ silhouette centered on that black; there are no paint variants.
 
 ## Conventions
 
-- UI strings: English in code, pt-BR in `Localizable.xcstrings` (one per
-  target). Write new UI text in English; `String(localized:)` for any text
+- UI strings: English in code, pt-BR and es in `Localizable.xcstrings` (one
+  per target, plus `Dash92-InfoPlist.xcstrings`). Write new UI text in English; `String(localized:)` for any text
   stored in a `String` (Text/Label/Button literals are extracted already).
-  Add the pt-BR translation in the catalog. Numbers use `Fmt` (current locale).
+  Add the pt-BR and es translations in the catalog. Don't re-sort or reformat
+  the catalogs when editing them by script (app: `json.dumps(indent=2)`;
+  widget/InfoPlist: Xcode's `" : "` style). Numbers use `Fmt` (current locale).
 - Code, commits, comments in English.
 - Commit messages: Conventional Commits, terse.
