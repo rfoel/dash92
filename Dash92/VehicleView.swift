@@ -57,6 +57,8 @@ struct VehicleView: View {
 
                 ECUReportSection(ecu: ecu, profile: store.profile)
 
+                BackupSection(ecu: ecu)
+
                 Section {
                     Button("Reset to D16Y8 defaults", role: .destructive) {
                         store.profile = VehicleProfile()

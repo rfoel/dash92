@@ -3040,6 +3040,96 @@
           }
         }
       }
+    },
+    "Couldn't read or write the archive.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível ler ou gravar o arquivo."
+          }
+        }
+      }
+    },
+    "This file isn't a Dash92 backup.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este arquivo não é um backup do Dash92."
+          }
+        }
+      }
+    },
+    "Save a backup": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salvar um backup"
+          }
+        }
+      }
+    },
+    "Restore from a backup": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurar de um backup"
+          }
+        }
+      }
+    },
+    "Backup": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backup"
+          }
+        }
+      }
+    },
+    "Trips, fuel history and these settings in one file. Save it to iCloud Drive to keep it safe or move to a new phone.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viagens, histórico de combustível e estes ajustes em um arquivo só. Salve no iCloud Drive para guardar ou levar para outro iPhone."
+          }
+        }
+      }
+    },
+    "Replace all trips, fuel history and settings with the backup?": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Substituir todas as viagens, o histórico de combustível e os ajustes pelo backup?"
+          }
+        }
+      }
+    },
+    "Restore": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurar"
+          }
+        }
+      }
+    },
+    "Backup restored.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backup restaurado."
+          }
+        }
+      }
     }
   },
   "version": "1.0"

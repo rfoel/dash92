@@ -433,6 +433,12 @@ final class TripLogger: NSObject, ObservableObject {
         }
     }
 
+    /// Re-reads the index after a backup restore.
+    func reload() {
+        guard !isRecording else { return }
+        loadIndex()
+    }
+
     private func loadIndex() {
         guard let data = try? Data(contentsOf: indexURL),
               var loaded = try? JSONDecoder().decode([TripSummary].self, from: data) else { return }

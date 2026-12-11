@@ -84,7 +84,14 @@ final class VehicleStore {
     }
 
     private init() {
-        profile = UserDefaults.standard.data(forKey: Self.key)
+        profile = Self.stored()
+    }
+
+    /// Re-reads the profile after a backup restore.
+    func reload() { profile = Self.stored() }
+
+    private static func stored() -> VehicleProfile {
+        UserDefaults.standard.data(forKey: key)
             .flatMap { try? JSONDecoder().decode(VehicleProfile.self, from: $0) } ?? VehicleProfile()
     }
 }

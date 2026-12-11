@@ -40,10 +40,10 @@ struct TankSession: Codable, Identifiable {
 @MainActor
 final class FuelTracker: ObservableObject {
     @Published private(set) var sessions: [TankSession] = []
-    @Published var tankSizeL: Double {
+    @Published var tankSizeL: Double = 45 {
         didSet { UserDefaults.standard.set(tankSizeL, forKey: "fuel.tankSizeL") }
     }
-    @Published var injectorFlowCcMin: Double {
+    @Published var injectorFlowCcMin: Double = 240 {
         didSet { UserDefaults.standard.set(injectorFlowCcMin, forKey: "fuel.injectorFlowCcMin") }
     }
     /// Virtual odometer: seeded from the cluster once, then integrated from VSS.
@@ -92,7 +92,7 @@ final class FuelTracker: ObservableObject {
     }
 
     /// Auto-adjust injector flow from full-to-full groups the app logged well.
-    @Published var autoCalibrate: Bool {
+    @Published var autoCalibrate: Bool = true {
         didSet { UserDefaults.standard.set(autoCalibrate, forKey: "fuel.autoCalibrate") }
     }
     @Published private(set) var lastCalibration: String? {
@@ -100,14 +100,20 @@ final class FuelTracker: ObservableObject {
     }
 
     init() {
+        let docs = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
+        fileURL = docs.appendingPathComponent("fuel_history.json")
+        reload()
+    }
+
+    /// Reads settings and history from disk (launch, backup restore).
+    func reload() {
         let defaults = UserDefaults.standard
         tankSizeL = defaults.object(forKey: "fuel.tankSizeL") as? Double ?? 45
         injectorFlowCcMin = defaults.object(forKey: "fuel.injectorFlowCcMin") as? Double ?? 240
         odometerKm = defaults.object(forKey: "fuel.odometerKm") as? Double
         autoCalibrate = defaults.object(forKey: "fuel.autoCalibrate") as? Bool ?? true
         lastCalibration = defaults.string(forKey: "fuel.lastCalibration")
-        let docs = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
-        fileURL = docs.appendingPathComponent("fuel_history.json")
+        sessions = []
         load()
     }
 

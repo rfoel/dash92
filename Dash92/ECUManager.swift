@@ -327,6 +327,14 @@ class ECUManager: NSObject, ObservableObject {
         }
     }
 
+    /// After a backup restore: re-read everything persisted.
+    func reloadStores() {
+        trips.reload()
+        fuel.reload()
+        VehicleStore.shared.reload()
+        objectWillChange.send()
+    }
+
     // MARK: - Trip replay
 
     /// Plays a recorded trip back through the dashboard. Behaves like demo
